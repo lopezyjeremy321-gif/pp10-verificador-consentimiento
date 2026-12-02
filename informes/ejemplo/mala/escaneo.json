@@ -1,6 +1,6 @@
 {
  "url": "http://127.0.0.1:4391/tienda/mala/",
- "fecha": "2026-12-02T10:24:49",
+ "fecha": "2026-12-02T10:37:05",
  "segundos": 53.7,
  "escenarios": {
   "sin_interaccion": {
@@ -83,6 +83,11 @@
      "tipo": "script"
     },
     {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-DEMO000000&gtm=45je6bi1h1z8d_G-DEMO000000za208xf1&_p=1796222175882&gcs=G111&gcd=13t3t3l3l5l1&npa=0&dma=0&cid=1179546539.1796222180&frm=0&pscdl=noapi&rcb=16&sr=1280x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=es-es&_s=1&tag_exp=115616985~115938466~115938469~119404697~120385422~121246026~121246034&sid=1796222179&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Ftienda%2Fmala%2F&dt=Moda%20Guayac%C3%A1n%20(demo)%20%C2%B7%20versi%C3%B3n%20con%20fallos&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=4791",
+     "fase": "antes",
+     "tipo": "fetch"
+    },
+    {
      "url": "https://analytics.tiktok.com/i18n/pixel/static/identify_f7846436.js",
      "fase": "antes",
      "tipo": "script"
@@ -96,11 +101,6 @@
      "url": "https://analytics.tiktok.com/api/v2/pixel",
      "fase": "antes",
      "tipo": "ping"
-    },
-    {
-     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-DEMO000000&gtm=45je6c10h2z8d_G-DEMO000000za208xf1&_p=1796221438929&gcs=G111&gcd=13t3t3l3l5l1&npa=0&dma=0&cid=283217851.1796221447&frm=0&pscdl=noapi&rcb=19&sr=1280x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=es-es&_s=1&tag_exp=115938466~115938468~119404697~120385422~121246026~121246034&sid=1796221447&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Ftienda%2Fmala%2F&dt=Moda%20Guayac%C3%A1n%20(demo)%20%C2%B7%20versi%C3%B3n%20con%20fallos&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=8721",
-     "fase": "antes",
-     "tipo": "fetch"
     },
     {
      "url": "https://analytics.tiktok.com/api/v2/pixel/act",
@@ -219,6 +219,11 @@
      "tipo": "script"
     },
     {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-DEMO000000&gtm=45je6bi1z8d_G-DEMO000000za208xf1&_p=1796222185197&gcs=G111&gcd=13t3t3l3l5l1&npa=0&dma=0&cid=471599228.1796222186&frm=0&pscdl=noapi&rcb=15&sr=1280x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=es-es&_s=1&tag_exp=115938465~115938469~119404697~120032690~120385422~121246026~121246034&sid=1796222186&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Ftienda%2Fmala%2F&dt=Moda%20Guayac%C3%A1n%20(demo)%20%C2%B7%20versi%C3%B3n%20con%20fallos&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=1258",
+     "fase": "antes",
+     "tipo": "fetch"
+    },
+    {
      "url": "https://analytics.tiktok.com/i18n/pixel/static/identify_f7846436.js",
      "fase": "antes",
      "tipo": "script"
@@ -232,11 +237,6 @@
      "url": "https://analytics.tiktok.com/api/v2/pixel",
      "fase": "antes",
      "tipo": "ping"
-    },
-    {
-     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-DEMO000000&gtm=45je6bi1z8d_G-DEMO000000za208xf1&_p=1796221452056&gcs=G111&gcd=13t3t3l3l5l1&npa=0&dma=0&cid=1129844709.1796221453&frm=0&pscdl=noapi&rcb=1&sr=1280x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=es-es&_s=1&tag_exp=115938466~115938468~119404696~120385423~121246026~121246034&sid=1796221452&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Ftienda%2Fmala%2F&dt=Moda%20Guayac%C3%A1n%20(demo)%20%C2%B7%20versi%C3%B3n%20con%20fallos&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=876",
-     "fase": "antes",
-     "tipo": "fetch"
     },
     {
      "url": "https://analytics.tiktok.com/api/v2/pixel/act",
@@ -383,7 +383,7 @@
      "tipo": "script"
     },
     {
-     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-DEMO000000&gtm=45je6bi1z8d_G-DEMO000000za208xf1&_p=1796221462894&gcs=G111&gcd=13t3t3l3l5l1&npa=0&dma=0&cid=1265788160.1796221464&frm=0&pscdl=noapi&rcb=6&sr=1280x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=es-es&_s=1&tag_exp=115616986~115938465~115938469~118012009~120385423~121246026~121246034&sid=1796221463&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Ftienda%2Fmala%2F&dt=Moda%20Guayac%C3%A1n%20(demo)%20%C2%B7%20versi%C3%B3n%20con%20fallos&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=908",
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-DEMO000000&gtm=45je6bi1z8d_G-DEMO000000za208xf1&_p=1796222196323&gcs=G111&gcd=13t3t3l3l5l1&npa=0&dma=0&cid=1978237873.1796222197&frm=0&pscdl=noapi&rcb=16&sr=1280x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=es-es&_s=1&tag_exp=115938466~115938468~120385422~121246026~121246034&sid=1796222196&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Ftienda%2Fmala%2F&dt=Moda%20Guayac%C3%A1n%20(demo)%20%C2%B7%20versi%C3%B3n%20con%20fallos&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=700",
      "fase": "antes",
      "tipo": "fetch"
     },
@@ -544,6 +544,11 @@
      "tipo": "script"
     },
     {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-DEMO000000&gtm=45je6c10h2z8d_G-DEMO000000za208xf1&_p=1796222206930&gcs=G111&gcd=13t3t3l3l5l1&npa=0&dma=0&cid=1379819908.1796222208&frm=0&pscdl=noapi&rcb=19&sr=1280x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=es-es&_s=1&tag_exp=115938466~115938469~119793974~120385422~121246026~121246034&sid=1796222207&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Ftienda%2Fmala%2F&dt=Moda%20Guayac%C3%A1n%20(demo)%20%C2%B7%20versi%C3%B3n%20con%20fallos&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=840",
+     "fase": "antes",
+     "tipo": "fetch"
+    },
+    {
      "url": "https://analytics.tiktok.com/i18n/pixel/static/identify_f7846436.js",
      "fase": "antes",
      "tipo": "script"
@@ -557,11 +562,6 @@
      "url": "https://analytics.tiktok.com/api/v2/pixel",
      "fase": "antes",
      "tipo": "ping"
-    },
-    {
-     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-DEMO000000&gtm=45je6bi1z8d_G-DEMO000000za208xf1&_p=1796221472851&gcs=G111&gcd=13t3t3l3l5l1&npa=0&dma=0&cid=1610781309.1796221474&frm=0&pscdl=noapi&rcb=4&sr=1280x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=es-es&_s=1&tag_exp=115938465~115938468~120385423~121246026~121246034&sid=1796221473&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Ftienda%2Fmala%2F&dt=Moda%20Guayac%C3%A1n%20(demo)%20%C2%B7%20versi%C3%B3n%20con%20fallos&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=787",
-     "fase": "antes",
-     "tipo": "fetch"
     },
     {
      "url": "https://analytics.tiktok.com/api/v2/pixel/act",
@@ -680,7 +680,7 @@
      "tipo": "script"
     },
     {
-     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-DEMO000000&gtm=45je6bi1z8d_G-DEMO000000za208xf1&_p=1796221478591&gcs=G111&gcd=13t3t3l3l5l1&npa=0&dma=0&cid=2096348524.1796221479&frm=0&pscdl=noapi&rcb=2&sr=1280x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=es-es&_s=1&tag_exp=115938465~115938469~120385422~121246026~121246034~124324575~124324583&sid=1796221479&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Ftienda%2Fmala%2F&dt=Moda%20Guayac%C3%A1n%20(demo)%20%C2%B7%20versi%C3%B3n%20con%20fallos&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=741",
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-DEMO000000&gtm=45je6bi1z8d_G-DEMO000000za208xf1&_p=1796222212386&gcs=G111&gcd=13t3t3l3l5l1&npa=0&dma=0&cid=2114059551.1796222213&frm=0&pscdl=noapi&rcb=6&sr=1280x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=es-es&_s=1&tag_exp=115616985~115938466~115938468~120385423~121246026~121246034~123785232&sid=1796222213&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Ftienda%2Fmala%2F&dt=Moda%20Guayac%C3%A1n%20(demo)%20%C2%B7%20versi%C3%B3n%20con%20fallos&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=765",
      "fase": "antes",
      "tipo": "fetch"
     },

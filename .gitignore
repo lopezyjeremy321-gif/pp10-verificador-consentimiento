@@ -14,3 +14,4 @@ informes/ejemplo/**/*.html
 informes/_video/
 # escaneos de clientes: nunca en git
 clientes/
+verificacion/*.log

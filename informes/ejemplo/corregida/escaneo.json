@@ -1,7 +1,7 @@
 {
  "url": "http://127.0.0.1:4391/tienda/corregida/",
- "fecha": "2026-12-02T10:25:39",
- "segundos": 41.6,
+ "fecha": "2026-12-02T10:39:59",
+ "segundos": 107.4,
  "escenarios": {
   "sin_interaccion": {
    "escenario": "sin_interaccion",
@@ -297,6 +297,11 @@
      "tipo": "script"
     },
     {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-DEMO000000&gtm=45je6bi1z8d_G-DEMO000000za208xf1&_p=1796222324784&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&cid=927920776.1796222326&frm=0&pscdl=noapi&rcb=13&sr=1280x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=es-es&_s=1&tag_exp=115938465~115938468~120385422~121246026~121246034&sid=1796222325&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Ftienda%2Fcorregida%2F&dt=Moda%20Guayac%C3%A1n%20(demo)%20%C2%B7%20versi%C3%B3n%20corregida&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=6177",
+     "fase": "despues",
+     "tipo": "fetch"
+    },
+    {
      "url": "https://analytics.tiktok.com/i18n/pixel/static/identify_f7846436.js",
      "fase": "despues",
      "tipo": "script"
@@ -310,11 +315,6 @@
      "url": "https://analytics.tiktok.com/api/v2/pixel",
      "fase": "despues",
      "tipo": "ping"
-    },
-    {
-     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-DEMO000000&gtm=45je6bi1z8d_G-DEMO000000za208xf1&_p=1796221518224&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&cid=1289598408.1796221519&frm=0&pscdl=noapi&rcb=12&sr=1280x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=es-es&_s=1&tag_exp=115938466~115938469~120385423~121246026~121246034&sid=1796221519&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Ftienda%2Fcorregida%2F&dt=Moda%20Guayac%C3%A1n%20(demo)%20%C2%B7%20versi%C3%B3n%20corregida&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=5355",
-     "fase": "despues",
-     "tipo": "fetch"
     },
     {
      "url": "https://analytics.tiktok.com/api/v2/pixel/act",
@@ -541,7 +541,7 @@
      "tipo": "script"
     },
     {
-     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-DEMO000000&gtm=45je6bi1z8d_G-DEMO000000za208xf1&_p=1796221531312&gcs=G101&gcd=13q3r3q3q5l1&npa=1&dma_cps=-&dma=0&cid=2138367416.1796221532&frm=0&pscdl=denied&rcb=9&sr=1280x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=es-es&_s=1&tag_exp=115616985~115938466~115938468~120385422~121246026~121246034~123785233&sid=1796221531&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Ftienda%2Fcorregida%2F&dt=Moda%20Guayac%C3%A1n%20(demo)%20%C2%B7%20versi%C3%B3n%20corregida&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=4913",
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-DEMO000000&gtm=45je6bi1h1z8d_G-DEMO000000za208xf1&_p=1796222340863&gcs=G101&gcd=13q3r3q3q5l1&npa=1&dma_cps=-&dma=0&cid=921970195.1796222342&frm=0&pscdl=denied&rcb=9&sr=1280x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=es-es&_s=1&tag_exp=115616986~115938465~115938468~120385422~121246026~121246034&sid=1796222341&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Ftienda%2Fcorregida%2F&dt=Moda%20Guayac%C3%A1n%20(demo)%20%C2%B7%20versi%C3%B3n%20corregida&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=6045",
      "fase": "despues",
      "tipo": "fetch"
     }
