@@ -1,0 +1,43 @@
+@font-face{font-family:"Libre Bodoni";src:url(/fonts/LibreBodoni-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Libre Bodoni";src:url(/fonts/LibreBodoni-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Karla;src:url(/fonts/Karla-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Karla;src:url(/fonts/Karla-700.woff2) format("woff2");font-weight:700;font-display:swap}
+/* capa 1 · valores (paleta guayacán: madera, flor lila, arena) */
+:root{--madera-900:#2b1d14;--madera-600:#6b4a33;--lila-700:#5b3f8c;--lila-200:#e6dcf5;--arena-50:#fbf7f0;--arena-200:#ece2d0;--verde-700:#2f6b3a;
+/* capa 2 · semántica */
+--bg:var(--arena-50);--surface:#fff;--line:var(--arena-200);--text:var(--madera-900);--muted:var(--madera-600);--accent:var(--lila-700);--accent-soft:var(--lila-200);--focus:#1c4fd8;
+/* capa 3 · componentes */
+--card-radius:4px;--banner-bg:#fff;--btn-bg:var(--accent);--btn-text:#fff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.55 Karla,system-ui,sans-serif}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.aviso-demo{background:var(--madera-900);color:#fff;text-align:center;padding:8px 16px;font-size:.9rem;margin:0}.aviso-demo p{margin:0}
+.aviso-demo a{color:#fff}
+header.tienda{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 24px;border-bottom:1px solid var(--line);background:var(--surface)}
+.marca{font:700 1.6rem/1 "Libre Bodoni",Georgia,serif;letter-spacing:.02em;text-decoration:none;color:var(--text)}
+nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0}
+.portada{padding:56px 24px;text-align:center;background:linear-gradient(160deg,var(--accent-soft),var(--arena-50))}
+.portada h1{font:700 clamp(2rem,5vw,3.2rem)/1.1 "Libre Bodoni",Georgia,serif;margin:0 0 10px}
+.portada p{margin:0 auto;max-width:46ch;color:var(--muted)}
+.productos{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px;padding:32px 24px;max-width:1100px;margin:0 auto;list-style:none}
+.producto{background:var(--surface);border:1px solid var(--line);border-radius:var(--card-radius);overflow:hidden}
+.foto{aspect-ratio:4/5;display:grid;place-items:end start;padding:12px;color:#fff;font:700 1.1rem "Libre Bodoni",serif}
+.producto h2{font:700 1.1rem "Libre Bodoni",serif;margin:12px 14px 4px}
+.producto p{margin:0 14px 14px;color:var(--muted)}
+.precio{font-weight:700;color:var(--text)}
+footer.tienda{padding:28px 24px 140px;border-top:1px solid var(--line);color:var(--muted);text-align:center}
+footer.tienda button.enlace{background:none;border:0;padding:0;font:inherit;color:var(--accent);text-decoration:underline;cursor:pointer}
+/* banner */
+.banner{position:fixed;left:16px;right:16px;bottom:16px;max-width:760px;margin:0 auto;background:var(--banner-bg);border:1px solid var(--line);box-shadow:0 10px 30px rgba(43,29,20,.18);border-radius:8px;padding:18px 20px;z-index:10}
+.banner h2{font:700 1.15rem "Libre Bodoni",serif;margin:0 0 6px}
+.banner p{margin:0 0 12px}
+.acciones{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{font:700 1rem Karla,sans-serif;padding:11px 20px;border-radius:6px;border:2px solid var(--btn-bg);background:var(--btn-bg);color:var(--btn-text);cursor:pointer}
+.btn.igual{background:var(--btn-bg);color:var(--btn-text)}
+.btn.borde{background:transparent;color:var(--accent)}
+.mini{font-size:.75rem;color:#a99a86;background:none;border:0;padding:4px;cursor:pointer;text-decoration:underline}
+.panel{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
+.panel label{display:flex;gap:8px;align-items:center;margin:6px 0}
+.gpc{background:var(--accent-soft);padding:8px 10px;border-radius:6px}
+[hidden]{display:none!important}

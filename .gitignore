@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.vercel/
+site/.vercel/
+.env
+.env*
+.pytest_cache/
+verificacion/_servidor/
+verificacion/scan_*.json
+informes/*
+!informes/ejemplo/
+informes/ejemplo/**/*.html
+informes/_video/
+# escaneos de clientes: nunca en git
+clientes/

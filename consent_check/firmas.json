@@ -1,0 +1,47 @@
+{
+ "version": "2026-12-02",
+ "nota": "Dominios, rutas y cookies públicas de cada proveedor. categoria: analitica | publicidad. Una petición cuenta si su host termina en uno de los dominios (y, si hay rutas, si la ruta empieza por una de ellas).",
+ "proveedores": [
+  {"id": "google_analytics", "nombre": "Google Analytics 4 / Tag Manager", "categoria": "analitica",
+   "dominios": ["googletagmanager.com", "google-analytics.com", "analytics.google.com"], "cookies": ["_ga", "_ga_*", "_gid", "_gat*"]},
+  {"id": "google_ads", "nombre": "Google Ads / DoubleClick", "categoria": "publicidad",
+   "dominios": ["googleadservices.com", "googlesyndication.com", "doubleclick.net", "google.com/pagead", "google.com/ccm", "adservice.google.com"], "cookies": ["_gcl_au", "_gcl_aw", "IDE", "test_cookie"]},
+  {"id": "meta", "nombre": "Meta Pixel (Facebook/Instagram)", "categoria": "publicidad",
+   "dominios": ["connect.facebook.net", "facebook.com/tr", "facebook.com/privacy_sandbox"], "cookies": ["_fbp", "_fbc", "fr"]},
+  {"id": "tiktok", "nombre": "TikTok Pixel", "categoria": "publicidad",
+   "dominios": ["analytics.tiktok.com", "analytics-sg.tiktok.com", "business-api.tiktok.com"], "cookies": ["_ttp", "_tt_enable_cookie", "ttcsid*", "ttwid"]},
+  {"id": "microsoft_ads", "nombre": "Microsoft Advertising (UET)", "categoria": "publicidad",
+   "dominios": ["bat.bing.com", "bat.bing.net"], "cookies": ["_uetsid", "_uetvid", "MUID"]},
+  {"id": "clarity", "nombre": "Microsoft Clarity", "categoria": "analitica", "dominios": ["clarity.ms"], "cookies": ["_clck", "_clsk", "CLID"]},
+  {"id": "hotjar", "nombre": "Hotjar", "categoria": "analitica", "dominios": ["hotjar.com", "hotjar.io"], "cookies": ["_hjSession*", "_hjSessionUser*", "_hjid"]},
+  {"id": "linkedin", "nombre": "LinkedIn Insight", "categoria": "publicidad", "dominios": ["snap.licdn.com", "px.ads.linkedin.com"], "cookies": ["li_fat_id", "lidc", "bcookie"]},
+  {"id": "pinterest", "nombre": "Pinterest Tag", "categoria": "publicidad", "dominios": ["ct.pinterest.com", "s.pinimg.com/ct"], "cookies": ["_pin_unauth", "_pinterest_ct_ua"]},
+  {"id": "snapchat", "nombre": "Snap Pixel", "categoria": "publicidad", "dominios": ["sc-static.net", "tr.snapchat.com"], "cookies": ["_scid", "_sctr"]},
+  {"id": "x_ads", "nombre": "X (Twitter) Ads", "categoria": "publicidad", "dominios": ["static.ads-twitter.com", "analytics.twitter.com", "ads-api.twitter.com"], "cookies": ["muc_ads", "personalization_id"]},
+  {"id": "criteo", "nombre": "Criteo", "categoria": "publicidad", "dominios": ["criteo.com", "criteo.net"], "cookies": ["cto_bundle"]},
+  {"id": "taboola", "nombre": "Taboola", "categoria": "publicidad", "dominios": ["taboola.com"], "cookies": ["t_gid"]},
+  {"id": "outbrain", "nombre": "Outbrain", "categoria": "publicidad", "dominios": ["outbrain.com"], "cookies": ["obuid"]},
+  {"id": "klaviyo", "nombre": "Klaviyo", "categoria": "publicidad", "dominios": ["static.klaviyo.com", "a.klaviyo.com"], "cookies": ["__kla_id"]},
+  {"id": "hubspot", "nombre": "HubSpot", "categoria": "publicidad", "dominios": ["js.hs-scripts.com", "js.hs-analytics.net", "track.hubspot.com", "js.hsadspixel.net"], "cookies": ["hubspotutk", "__hstc", "__hssc"]},
+  {"id": "yandex", "nombre": "Yandex Metrica", "categoria": "analitica", "dominios": ["mc.yandex.ru", "mc.yandex.com"], "cookies": ["_ym_uid", "_ym_d"]},
+  {"id": "segment", "nombre": "Segment", "categoria": "analitica", "dominios": ["cdn.segment.com", "api.segment.io"], "cookies": ["ajs_anonymous_id"]},
+  {"id": "mixpanel", "nombre": "Mixpanel", "categoria": "analitica", "dominios": ["mixpanel.com", "mxpnl.com"], "cookies": ["mp_*"]},
+  {"id": "amplitude", "nombre": "Amplitude", "categoria": "analitica", "dominios": ["amplitude.com"], "cookies": ["AMP_*"]}
+ ],
+ "cmp": [
+  {"id": "onetrust", "nombre": "OneTrust", "dominios": ["cookielaw.org", "onetrust.com"], "aceptar": "#onetrust-accept-btn-handler", "rechazar": "#onetrust-reject-all-handler", "config": "#onetrust-pc-btn-handler"},
+  {"id": "cookiebot", "nombre": "Cookiebot", "dominios": ["cookiebot.com", "cookiebot.eu"], "aceptar": "#CybotCookiebotDialogBodyLevelButtonLevelOptinAllowAll", "rechazar": "#CybotCookiebotDialogBodyButtonDecline", "config": "#CybotCookiebotDialogBodyLevelButtonCustomize"},
+  {"id": "didomi", "nombre": "Didomi", "dominios": ["privacy-center.org"], "aceptar": "#didomi-notice-agree-button", "rechazar": "#didomi-notice-disagree-button", "config": "#didomi-notice-learn-more-button"},
+  {"id": "usercentrics", "nombre": "Usercentrics", "dominios": ["usercentrics.eu"], "aceptar": "[data-testid=uc-accept-all-button]", "rechazar": "[data-testid=uc-deny-all-button]", "config": "[data-testid=uc-more-button]"},
+  {"id": "cookieyes", "nombre": "CookieYes", "dominios": ["cdn-cookieyes.com"], "aceptar": ".cky-btn-accept", "rechazar": ".cky-btn-reject", "config": ".cky-btn-customize"},
+  {"id": "osano", "nombre": "Osano", "dominios": ["osano.com"], "aceptar": ".osano-cm-accept-all", "rechazar": ".osano-cm-denyAll", "config": ".osano-cm-manage"},
+  {"id": "iubenda", "nombre": "iubenda", "dominios": ["iubenda.com"], "aceptar": ".iubenda-cs-accept-btn", "rechazar": ".iubenda-cs-reject-btn", "config": ".iubenda-cs-customize-btn"},
+  {"id": "complianz", "nombre": "Complianz", "dominios": [], "aceptar": ".cmplz-accept", "rechazar": ".cmplz-deny", "config": ".cmplz-view-preferences"}
+ ],
+ "texto": {
+  "aceptar": "^\\s*(?:¡\\s*)?(aceptar|acepto|accept|allow|agree|permitir|de acuerdo|ok|got it|entendido)\\b",
+  "rechazar": "(rechaz|reject|decline|deny|deneg|solo (las )?(cookies )?necesarias|only (strictly )?necessary|necessary only|no acepto|continuar sin aceptar|continue without)",
+  "config": "(configur|preferencias|settings|customi[sz]|manage|gestionar|elegir|opciones|options|more choices)",
+  "no_vender": "(do not sell|don.t sell|your privacy choices|no vender|tus opciones de privacidad|limit the use of my sensitive)"
+ }
+}

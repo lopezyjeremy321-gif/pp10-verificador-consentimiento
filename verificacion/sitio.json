@@ -1,0 +1,17 @@
+{
+ "axe": {
+  "/ light": [],
+  "/es/ light": [],
+  "/tienda/corregida/ light": [],
+  "/ dark": [],
+  "/es/ dark": [],
+  "/tienda/corregida/ dark": []
+ },
+ "tienda_rota_axe_informativo": [
+  "color-contrast"
+ ],
+ "movil_sin_scroll_horizontal /": true,
+ "movil_sin_scroll_horizontal /es/": true,
+ "movil_sin_scroll_horizontal /tienda/corregida/": true,
+ "axe_total": 0
+}

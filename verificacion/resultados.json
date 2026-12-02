@@ -1,0 +1,289 @@
+{
+ "criterios": {
+  "mala_detecta_los_3_pixeles_antes_del_consentimiento": true,
+  "mala_detecta_gpc_ignorado": true,
+  "corregida_0_terceros_de_marketing_antes": true,
+  "corregida_respeta_rechazo": true,
+  "corregida_respeta_gpc": true,
+  "corregida_carga_todo_al_aceptar": true
+ },
+ "mala": {
+  "marketing_antes": [
+   "google_analytics",
+   "meta",
+   "tiktok"
+  ],
+  "hallazgos": [
+   {
+    "id": "antes",
+    "gravedad": "alta",
+    "titulo": {
+     "es": "Trackers de marketing antes de cualquier elección",
+     "en": "Marketing trackers before any choice"
+    }
+   },
+   {
+    "id": "capa",
+    "gravedad": "alta",
+    "titulo": {
+     "es": "No hay «Rechazar» en la primera capa del banner",
+     "en": "No “Reject” on the banner’s first layer"
+    }
+   },
+   {
+    "id": "cm_concedido",
+    "gravedad": "alta",
+    "titulo": {
+     "es": "Consent Mode concede por defecto",
+     "en": "Consent Mode grants by default"
+    }
+   },
+   {
+    "id": "rechazo",
+    "gravedad": "alta",
+    "titulo": {
+     "es": "Después de «rechazar» siguen los trackers",
+     "en": "Trackers still present after “reject”"
+    }
+   },
+   {
+    "id": "gpc",
+    "gravedad": "alta",
+    "titulo": {
+     "es": "Se ignora la señal GPC del navegador",
+     "en": "The browser’s GPC signal is ignored"
+    }
+   },
+   {
+    "id": "cm_v2",
+    "gravedad": "media",
+    "titulo": {
+     "es": "Consent Mode incompleto: faltan las señales v2",
+     "en": "Consent Mode incomplete: v2 signals missing"
+    }
+   },
+   {
+    "id": "no_vender",
+    "gravedad": "baja",
+    "titulo": {
+     "es": "Falta el enlace «No vender ni compartir mis datos»",
+     "en": "No “Do Not Sell or Share” link"
+    }
+   }
+  ],
+  "publicidad_con_gpc": [
+   "meta",
+   "tiktok"
+  ],
+  "resumen": {
+   "sin_interaccion": {
+    "antes": [
+     "google_analytics",
+     "meta",
+     "tiktok"
+    ],
+    "despues": null,
+    "marketing_antes": [
+     "google_analytics",
+     "meta",
+     "tiktok"
+    ],
+    "cmp": null,
+    "clic": null
+   },
+   "rechazar": {
+    "antes": [
+     "google_analytics",
+     "meta",
+     "tiktok"
+    ],
+    "despues": [
+     "tiktok"
+    ],
+    "marketing_antes": [
+     "google_analytics",
+     "meta",
+     "tiktok"
+    ],
+    "cmp": null,
+    "clic": {
+     "pulsado": "rechazar",
+     "primera_capa": false
+    }
+   },
+   "aceptar": {
+    "antes": [
+     "google_analytics",
+     "meta",
+     "tiktok"
+    ],
+    "despues": [
+     "tiktok"
+    ],
+    "marketing_antes": [
+     "google_analytics",
+     "meta",
+     "tiktok"
+    ],
+    "cmp": null,
+    "clic": {
+     "pulsado": "¡Aceptar y continuar!",
+     "primera_capa": true
+    }
+   },
+   "gpc_sin_interaccion": {
+    "antes": [
+     "google_analytics",
+     "meta",
+     "tiktok"
+    ],
+    "despues": null,
+    "marketing_antes": [
+     "google_analytics",
+     "meta",
+     "tiktok"
+    ],
+    "cmp": null,
+    "clic": null
+   },
+   "gpc_aceptar": {
+    "antes": [
+     "google_analytics",
+     "meta",
+     "tiktok"
+    ],
+    "despues": [
+     "tiktok"
+    ],
+    "marketing_antes": [
+     "google_analytics",
+     "meta",
+     "tiktok"
+    ],
+    "cmp": null,
+    "clic": {
+     "pulsado": "¡Aceptar y continuar!",
+     "primera_capa": true
+    }
+   }
+  },
+  "segundos": 53.7
+ },
+ "corregida": {
+  "marketing_antes": [],
+  "hallazgos": [],
+  "publicidad_con_gpc": [],
+  "resumen": {
+   "sin_interaccion": {
+    "antes": [],
+    "despues": null,
+    "marketing_antes": [],
+    "cmp": null,
+    "clic": null
+   },
+   "rechazar": {
+    "antes": [],
+    "despues": [],
+    "marketing_antes": [],
+    "cmp": null,
+    "clic": {
+     "pulsado": "Rechazar todo",
+     "primera_capa": true
+    }
+   },
+   "aceptar": {
+    "antes": [],
+    "despues": [
+     "google_analytics",
+     "meta",
+     "tiktok"
+    ],
+    "marketing_antes": [],
+    "cmp": null,
+    "clic": {
+     "pulsado": "Aceptar todo",
+     "primera_capa": true
+    }
+   },
+   "gpc_sin_interaccion": {
+    "antes": [],
+    "despues": null,
+    "marketing_antes": [],
+    "cmp": null,
+    "clic": null
+   },
+   "gpc_aceptar": {
+    "antes": [],
+    "despues": [
+     "google_analytics"
+    ],
+    "marketing_antes": [],
+    "cmp": null,
+    "clic": {
+     "pulsado": "Aceptar todo",
+     "primera_capa": true
+    }
+   }
+  },
+  "segundos": 41.6
+ },
+ "recurrente": {
+  "escenarios": {
+   "sin_interaccion": {
+    "nuevos": [],
+    "desaparecidos": [
+     "google_analytics",
+     "meta",
+     "tiktok"
+    ]
+   },
+   "rechazar": {
+    "nuevos": [],
+    "desaparecidos": [
+     "google_analytics",
+     "meta",
+     "tiktok"
+    ]
+   },
+   "aceptar": {
+    "nuevos": [],
+    "desaparecidos": []
+   },
+   "gpc_sin_interaccion": {
+    "nuevos": [],
+    "desaparecidos": [
+     "google_analytics",
+     "meta",
+     "tiktok"
+    ]
+   },
+   "gpc_aceptar": {
+    "nuevos": [],
+    "desaparecidos": [
+     "meta",
+     "tiktok"
+    ]
+   }
+  },
+  "hallazgos_nuevos": [],
+  "hallazgos_resueltos": [
+   "antes",
+   "capa",
+   "cm_concedido",
+   "cm_v2",
+   "gpc",
+   "no_vender",
+   "rechazo"
+  ]
+ },
+ "escenarios": [
+  "sin_interaccion",
+  "rechazar",
+  "aceptar",
+  "gpc_sin_interaccion",
+  "gpc_aceptar"
+ ],
+ "proveedores_en_la_base": 20,
+ "cmp_en_la_base": 8,
+ "nota": "Scripts reales de Google, Meta y TikTok con identificadores falsos, cargados desde 127.0.0.1."
+}

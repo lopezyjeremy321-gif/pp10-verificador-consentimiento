@@ -1,0 +1,599 @@
+{
+ "url": "http://127.0.0.1:4391/tienda/corregida/",
+ "fecha": "2026-12-02T10:25:39",
+ "segundos": 41.6,
+ "escenarios": {
+  "sin_interaccion": {
+   "escenario": "sin_interaccion",
+   "gpc": false,
+   "url": "http://127.0.0.1:4391/tienda/corregida/",
+   "cmp": null,
+   "botones": {
+    "config": {
+     "texto": "Preferencias de cookies",
+     "area": 4811,
+     "alto": 26,
+     "fuente": 17,
+     "fondo": "rgba(0, 0, 0, 0)",
+     "color": "rgb(91, 63, 140)",
+     "borde": false,
+     "selector": "#pie-preferencias"
+    },
+    "aceptar": {
+     "texto": "Aceptar todo",
+     "area": 6344,
+     "alto": 45,
+     "fuente": 16,
+     "fondo": "rgb(91, 63, 140)",
+     "color": "rgb(255, 255, 255)",
+     "borde": true,
+     "selector": "#b-aceptar"
+    },
+    "rechazar": {
+     "texto": "Rechazar todo",
+     "area": 6860,
+     "alto": 45,
+     "fuente": 16,
+     "fondo": "rgb(91, 63, 140)",
+     "color": "rgb(255, 255, 255)",
+     "borde": true,
+     "selector": "#b-rechazar"
+    }
+   },
+   "clic": null,
+   "peticiones": [
+    {
+     "url": "http://127.0.0.1:4391/tienda/corregida/",
+     "fase": "antes",
+     "tipo": "document"
+    },
+    {
+     "url": "http://127.0.0.1:4391/tienda/comun/tienda.css",
+     "fase": "antes",
+     "tipo": "stylesheet"
+    },
+    {
+     "url": "http://127.0.0.1:4391/tienda/corregida/consentimiento.js",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "http://127.0.0.1:4391/fonts/Karla-400.woff2",
+     "fase": "antes",
+     "tipo": "font"
+    },
+    {
+     "url": "http://127.0.0.1:4391/fonts/LibreBodoni-700.woff2",
+     "fase": "antes",
+     "tipo": "font"
+    },
+    {
+     "url": "http://127.0.0.1:4391/fonts/Karla-700.woff2",
+     "fase": "antes",
+     "tipo": "font"
+    }
+   ],
+   "cookies_antes": [],
+   "cookies_despues": null,
+   "localstorage": [],
+   "consent_antes": [
+    {
+     "accion": "default",
+     "valores": {
+      "ad_storage": "denied",
+      "ad_user_data": "denied",
+      "ad_personalization": "denied",
+      "analytics_storage": "denied",
+      "wait_for_update": 500
+     }
+    }
+   ],
+   "consent_despues": null,
+   "enlace_no_vender": true
+  },
+  "rechazar": {
+   "escenario": "rechazar",
+   "gpc": false,
+   "url": "http://127.0.0.1:4391/tienda/corregida/",
+   "cmp": null,
+   "botones": {
+    "config": {
+     "texto": "Preferencias de cookies",
+     "area": 4811,
+     "alto": 26,
+     "fuente": 17,
+     "fondo": "rgba(0, 0, 0, 0)",
+     "color": "rgb(91, 63, 140)",
+     "borde": false,
+     "selector": "#pie-preferencias"
+    },
+    "aceptar": {
+     "texto": "Aceptar todo",
+     "area": 6344,
+     "alto": 45,
+     "fuente": 16,
+     "fondo": "rgb(91, 63, 140)",
+     "color": "rgb(255, 255, 255)",
+     "borde": true,
+     "selector": "#b-aceptar"
+    },
+    "rechazar": {
+     "texto": "Rechazar todo",
+     "area": 6860,
+     "alto": 45,
+     "fuente": 16,
+     "fondo": "rgb(91, 63, 140)",
+     "color": "rgb(255, 255, 255)",
+     "borde": true,
+     "selector": "#b-rechazar"
+    }
+   },
+   "clic": {
+    "pulsado": "Rechazar todo",
+    "primera_capa": true
+   },
+   "peticiones": [
+    {
+     "url": "http://127.0.0.1:4391/tienda/corregida/",
+     "fase": "antes",
+     "tipo": "document"
+    },
+    {
+     "url": "http://127.0.0.1:4391/tienda/comun/tienda.css",
+     "fase": "antes",
+     "tipo": "stylesheet"
+    },
+    {
+     "url": "http://127.0.0.1:4391/tienda/corregida/consentimiento.js",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "http://127.0.0.1:4391/fonts/Karla-400.woff2",
+     "fase": "antes",
+     "tipo": "font"
+    },
+    {
+     "url": "http://127.0.0.1:4391/fonts/LibreBodoni-700.woff2",
+     "fase": "antes",
+     "tipo": "font"
+    },
+    {
+     "url": "http://127.0.0.1:4391/fonts/Karla-700.woff2",
+     "fase": "antes",
+     "tipo": "font"
+    }
+   ],
+   "cookies_antes": [],
+   "cookies_despues": [],
+   "localstorage": [
+    "consentimiento-v2"
+   ],
+   "consent_antes": [
+    {
+     "accion": "default",
+     "valores": {
+      "ad_storage": "denied",
+      "ad_user_data": "denied",
+      "ad_personalization": "denied",
+      "analytics_storage": "denied",
+      "wait_for_update": 500
+     }
+    }
+   ],
+   "consent_despues": [
+    {
+     "accion": "default",
+     "valores": {
+      "ad_storage": "denied",
+      "ad_user_data": "denied",
+      "ad_personalization": "denied",
+      "analytics_storage": "denied",
+      "wait_for_update": 500
+     }
+    },
+    {
+     "accion": "update",
+     "valores": {
+      "analytics_storage": "denied",
+      "ad_storage": "denied",
+      "ad_user_data": "denied",
+      "ad_personalization": "denied"
+     }
+    }
+   ],
+   "enlace_no_vender": true
+  },
+  "aceptar": {
+   "escenario": "aceptar",
+   "gpc": false,
+   "url": "http://127.0.0.1:4391/tienda/corregida/",
+   "cmp": null,
+   "botones": {
+    "config": {
+     "texto": "Preferencias de cookies",
+     "area": 4811,
+     "alto": 26,
+     "fuente": 17,
+     "fondo": "rgba(0, 0, 0, 0)",
+     "color": "rgb(91, 63, 140)",
+     "borde": false,
+     "selector": "#pie-preferencias"
+    },
+    "aceptar": {
+     "texto": "Aceptar todo",
+     "area": 6344,
+     "alto": 45,
+     "fuente": 16,
+     "fondo": "rgb(91, 63, 140)",
+     "color": "rgb(255, 255, 255)",
+     "borde": true,
+     "selector": "#b-aceptar"
+    },
+    "rechazar": {
+     "texto": "Rechazar todo",
+     "area": 6860,
+     "alto": 45,
+     "fuente": 16,
+     "fondo": "rgb(91, 63, 140)",
+     "color": "rgb(255, 255, 255)",
+     "borde": true,
+     "selector": "#b-rechazar"
+    }
+   },
+   "clic": {
+    "pulsado": "Aceptar todo",
+    "primera_capa": true
+   },
+   "peticiones": [
+    {
+     "url": "http://127.0.0.1:4391/tienda/corregida/",
+     "fase": "antes",
+     "tipo": "document"
+    },
+    {
+     "url": "http://127.0.0.1:4391/tienda/comun/tienda.css",
+     "fase": "antes",
+     "tipo": "stylesheet"
+    },
+    {
+     "url": "http://127.0.0.1:4391/tienda/corregida/consentimiento.js",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "http://127.0.0.1:4391/fonts/Karla-400.woff2",
+     "fase": "antes",
+     "tipo": "font"
+    },
+    {
+     "url": "http://127.0.0.1:4391/fonts/LibreBodoni-700.woff2",
+     "fase": "antes",
+     "tipo": "font"
+    },
+    {
+     "url": "http://127.0.0.1:4391/fonts/Karla-700.woff2",
+     "fase": "antes",
+     "tipo": "font"
+    },
+    {
+     "url": "https://www.googletagmanager.com/gtag/js?id=G-DEMO000000",
+     "fase": "despues",
+     "tipo": "script"
+    },
+    {
+     "url": "https://connect.facebook.net/en_US/fbevents.js",
+     "fase": "despues",
+     "tipo": "script"
+    },
+    {
+     "url": "https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=CDEMO0000000000000000&lib=ttq",
+     "fase": "despues",
+     "tipo": "script"
+    },
+    {
+     "url": "https://analytics.tiktok.com/i18n/pixel/static/main.MTUyMzg1YjAxMA.js",
+     "fase": "despues",
+     "tipo": "script"
+    },
+    {
+     "url": "https://analytics.tiktok.com/i18n/pixel/static/identify_f7846436.js",
+     "fase": "despues",
+     "tipo": "script"
+    },
+    {
+     "url": "https://analytics-ipv6.tiktokw.us/ipv6/enrich_ipv6",
+     "fase": "despues",
+     "tipo": "ping"
+    },
+    {
+     "url": "https://analytics.tiktok.com/api/v2/pixel",
+     "fase": "despues",
+     "tipo": "ping"
+    },
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-DEMO000000&gtm=45je6bi1z8d_G-DEMO000000za208xf1&_p=1796221518224&gcs=G111&gcd=13r3r3r3r5l1&npa=0&dma=0&cid=1289598408.1796221519&frm=0&pscdl=noapi&rcb=12&sr=1280x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=es-es&_s=1&tag_exp=115938466~115938469~120385423~121246026~121246034&sid=1796221519&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Ftienda%2Fcorregida%2F&dt=Moda%20Guayac%C3%A1n%20(demo)%20%C2%B7%20versi%C3%B3n%20corregida&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=5355",
+     "fase": "despues",
+     "tipo": "fetch"
+    },
+    {
+     "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+     "fase": "despues",
+     "tipo": "ping"
+    }
+   ],
+   "cookies_antes": [],
+   "cookies_despues": [
+    {
+     "nombre": "_ttp",
+     "dominio": ".tiktok.com"
+    },
+    {
+     "nombre": "_ga_DEMO000000",
+     "dominio": "127.0.0.1"
+    },
+    {
+     "nombre": "_ga",
+     "dominio": "127.0.0.1"
+    }
+   ],
+   "localstorage": [
+    "consentimiento-v2"
+   ],
+   "consent_antes": [
+    {
+     "accion": "default",
+     "valores": {
+      "ad_storage": "denied",
+      "ad_user_data": "denied",
+      "ad_personalization": "denied",
+      "analytics_storage": "denied",
+      "wait_for_update": 500
+     }
+    }
+   ],
+   "consent_despues": [
+    {
+     "accion": "default",
+     "valores": {
+      "ad_storage": "denied",
+      "ad_user_data": "denied",
+      "ad_personalization": "denied",
+      "analytics_storage": "denied",
+      "wait_for_update": 500
+     }
+    },
+    {
+     "accion": "update",
+     "valores": {
+      "analytics_storage": "granted",
+      "ad_storage": "granted",
+      "ad_user_data": "granted",
+      "ad_personalization": "granted"
+     }
+    }
+   ],
+   "enlace_no_vender": true
+  },
+  "gpc_sin_interaccion": {
+   "escenario": "gpc_sin_interaccion",
+   "gpc": true,
+   "url": "http://127.0.0.1:4391/tienda/corregida/",
+   "cmp": null,
+   "botones": {
+    "config": {
+     "texto": "Preferencias de cookies",
+     "area": 4811,
+     "alto": 26,
+     "fuente": 17,
+     "fondo": "rgba(0, 0, 0, 0)",
+     "color": "rgb(91, 63, 140)",
+     "borde": false,
+     "selector": "#pie-preferencias"
+    },
+    "aceptar": {
+     "texto": "Aceptar todo",
+     "area": 6344,
+     "alto": 45,
+     "fuente": 16,
+     "fondo": "rgb(91, 63, 140)",
+     "color": "rgb(255, 255, 255)",
+     "borde": true,
+     "selector": "#b-aceptar"
+    },
+    "rechazar": {
+     "texto": "Rechazar todo",
+     "area": 6860,
+     "alto": 45,
+     "fuente": 16,
+     "fondo": "rgb(91, 63, 140)",
+     "color": "rgb(255, 255, 255)",
+     "borde": true,
+     "selector": "#b-rechazar"
+    }
+   },
+   "clic": null,
+   "peticiones": [
+    {
+     "url": "http://127.0.0.1:4391/tienda/corregida/",
+     "fase": "antes",
+     "tipo": "document"
+    },
+    {
+     "url": "http://127.0.0.1:4391/tienda/comun/tienda.css",
+     "fase": "antes",
+     "tipo": "stylesheet"
+    },
+    {
+     "url": "http://127.0.0.1:4391/tienda/corregida/consentimiento.js",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "http://127.0.0.1:4391/fonts/Karla-400.woff2",
+     "fase": "antes",
+     "tipo": "font"
+    },
+    {
+     "url": "http://127.0.0.1:4391/fonts/LibreBodoni-700.woff2",
+     "fase": "antes",
+     "tipo": "font"
+    },
+    {
+     "url": "http://127.0.0.1:4391/fonts/Karla-700.woff2",
+     "fase": "antes",
+     "tipo": "font"
+    }
+   ],
+   "cookies_antes": [],
+   "cookies_despues": null,
+   "localstorage": [],
+   "consent_antes": [
+    {
+     "accion": "default",
+     "valores": {
+      "ad_storage": "denied",
+      "ad_user_data": "denied",
+      "ad_personalization": "denied",
+      "analytics_storage": "denied",
+      "wait_for_update": 500
+     }
+    }
+   ],
+   "consent_despues": null,
+   "enlace_no_vender": true
+  },
+  "gpc_aceptar": {
+   "escenario": "gpc_aceptar",
+   "gpc": true,
+   "url": "http://127.0.0.1:4391/tienda/corregida/",
+   "cmp": null,
+   "botones": {
+    "config": {
+     "texto": "Preferencias de cookies",
+     "area": 4811,
+     "alto": 26,
+     "fuente": 17,
+     "fondo": "rgba(0, 0, 0, 0)",
+     "color": "rgb(91, 63, 140)",
+     "borde": false,
+     "selector": "#pie-preferencias"
+    },
+    "aceptar": {
+     "texto": "Aceptar todo",
+     "area": 6344,
+     "alto": 45,
+     "fuente": 16,
+     "fondo": "rgb(91, 63, 140)",
+     "color": "rgb(255, 255, 255)",
+     "borde": true,
+     "selector": "#b-aceptar"
+    },
+    "rechazar": {
+     "texto": "Rechazar todo",
+     "area": 6860,
+     "alto": 45,
+     "fuente": 16,
+     "fondo": "rgb(91, 63, 140)",
+     "color": "rgb(255, 255, 255)",
+     "borde": true,
+     "selector": "#b-rechazar"
+    }
+   },
+   "clic": {
+    "pulsado": "Aceptar todo",
+    "primera_capa": true
+   },
+   "peticiones": [
+    {
+     "url": "http://127.0.0.1:4391/tienda/corregida/",
+     "fase": "antes",
+     "tipo": "document"
+    },
+    {
+     "url": "http://127.0.0.1:4391/tienda/comun/tienda.css",
+     "fase": "antes",
+     "tipo": "stylesheet"
+    },
+    {
+     "url": "http://127.0.0.1:4391/tienda/corregida/consentimiento.js",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "http://127.0.0.1:4391/fonts/Karla-400.woff2",
+     "fase": "antes",
+     "tipo": "font"
+    },
+    {
+     "url": "http://127.0.0.1:4391/fonts/LibreBodoni-700.woff2",
+     "fase": "antes",
+     "tipo": "font"
+    },
+    {
+     "url": "http://127.0.0.1:4391/fonts/Karla-700.woff2",
+     "fase": "antes",
+     "tipo": "font"
+    },
+    {
+     "url": "https://www.googletagmanager.com/gtag/js?id=G-DEMO000000",
+     "fase": "despues",
+     "tipo": "script"
+    },
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-DEMO000000&gtm=45je6bi1z8d_G-DEMO000000za208xf1&_p=1796221531312&gcs=G101&gcd=13q3r3q3q5l1&npa=1&dma_cps=-&dma=0&cid=2138367416.1796221532&frm=0&pscdl=denied&rcb=9&sr=1280x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=es-es&_s=1&tag_exp=115616985~115938466~115938468~120385422~121246026~121246034~123785233&sid=1796221531&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Ftienda%2Fcorregida%2F&dt=Moda%20Guayac%C3%A1n%20(demo)%20%C2%B7%20versi%C3%B3n%20corregida&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=4913",
+     "fase": "despues",
+     "tipo": "fetch"
+    }
+   ],
+   "cookies_antes": [],
+   "cookies_despues": [
+    {
+     "nombre": "_ga_DEMO000000",
+     "dominio": "127.0.0.1"
+    },
+    {
+     "nombre": "_ga",
+     "dominio": "127.0.0.1"
+    }
+   ],
+   "localstorage": [
+    "consentimiento-v2"
+   ],
+   "consent_antes": [
+    {
+     "accion": "default",
+     "valores": {
+      "ad_storage": "denied",
+      "ad_user_data": "denied",
+      "ad_personalization": "denied",
+      "analytics_storage": "denied",
+      "wait_for_update": 500
+     }
+    }
+   ],
+   "consent_despues": [
+    {
+     "accion": "default",
+     "valores": {
+      "ad_storage": "denied",
+      "ad_user_data": "denied",
+      "ad_personalization": "denied",
+      "analytics_storage": "denied",
+      "wait_for_update": 500
+     }
+    },
+    {
+     "accion": "update",
+     "valores": {
+      "analytics_storage": "granted",
+      "ad_storage": "denied",
+      "ad_user_data": "denied",
+      "ad_personalization": "denied"
+     }
+    }
+   ],
+   "enlace_no_vender": true
+  }
+ }
+}

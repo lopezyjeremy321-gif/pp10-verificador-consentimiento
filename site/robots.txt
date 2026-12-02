@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /tienda/
+Sitemap: https://pp10-verificador-consentimiento.vercel.app/sitemap.xml

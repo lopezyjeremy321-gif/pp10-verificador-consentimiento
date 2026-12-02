@@ -1,0 +1,49 @@
+{
+ "escenarios": {
+  "sin_interaccion": {
+   "nuevos": [],
+   "desaparecidos": [
+    "google_analytics",
+    "meta",
+    "tiktok"
+   ]
+  },
+  "rechazar": {
+   "nuevos": [],
+   "desaparecidos": [
+    "google_analytics",
+    "meta",
+    "tiktok"
+   ]
+  },
+  "aceptar": {
+   "nuevos": [],
+   "desaparecidos": []
+  },
+  "gpc_sin_interaccion": {
+   "nuevos": [],
+   "desaparecidos": [
+    "google_analytics",
+    "meta",
+    "tiktok"
+   ]
+  },
+  "gpc_aceptar": {
+   "nuevos": [],
+   "desaparecidos": [
+    "meta",
+    "tiktok"
+   ]
+  }
+ },
+ "hallazgos_nuevos": [],
+ "hallazgos_resueltos": [
+  "antes",
+  "capa",
+  "cm_concedido",
+  "cm_v2",
+  "gpc",
+  "no_vender",
+  "rechazo"
+ ]
+}

@@ -1,0 +1,765 @@
+{
+ "url": "http://127.0.0.1:4391/tienda/mala/",
+ "fecha": "2026-12-02T10:24:49",
+ "segundos": 53.7,
+ "escenarios": {
+  "sin_interaccion": {
+   "escenario": "sin_interaccion",
+   "gpc": false,
+   "url": "http://127.0.0.1:4391/tienda/mala/",
+   "cmp": null,
+   "botones": {
+    "aceptar": {
+     "texto": "¡Aceptar y continuar!",
+     "area": 9131,
+     "alto": 45,
+     "fuente": 16,
+     "fondo": "rgb(91, 63, 140)",
+     "color": "rgb(255, 255, 255)",
+     "borde": true,
+     "selector": "#b-aceptar"
+    },
+    "config": {
+     "texto": "configurar",
+     "area": 1350,
+     "alto": 22,
+     "fuente": 12,
+     "fondo": "rgba(0, 0, 0, 0)",
+     "color": "rgb(169, 154, 134)",
+     "borde": false,
+     "selector": "#b-config"
+    }
+   },
+   "clic": null,
+   "peticiones": [
+    {
+     "url": "http://127.0.0.1:4391/tienda/mala/",
+     "fase": "antes",
+     "tipo": "document"
+    },
+    {
+     "url": "http://127.0.0.1:4391/tienda/comun/tienda.css",
+     "fase": "antes",
+     "tipo": "stylesheet"
+    },
+    {
+     "url": "http://127.0.0.1:4391/tienda/mala/marketing.js",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "https://www.googletagmanager.com/gtag/js?id=G-DEMO000000",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "https://connect.facebook.net/en_US/fbevents.js",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=CDEMO0000000000000000&lib=ttq",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "http://127.0.0.1:4391/fonts/Karla-400.woff2",
+     "fase": "antes",
+     "tipo": "font"
+    },
+    {
+     "url": "http://127.0.0.1:4391/fonts/LibreBodoni-700.woff2",
+     "fase": "antes",
+     "tipo": "font"
+    },
+    {
+     "url": "http://127.0.0.1:4391/fonts/Karla-700.woff2",
+     "fase": "antes",
+     "tipo": "font"
+    },
+    {
+     "url": "https://analytics.tiktok.com/i18n/pixel/static/main.MTUyMzg1YjAxMA.js",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "https://analytics.tiktok.com/i18n/pixel/static/identify_f7846436.js",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "https://analytics-ipv6.tiktokw.us/ipv6/enrich_ipv6",
+     "fase": "antes",
+     "tipo": "ping"
+    },
+    {
+     "url": "https://analytics.tiktok.com/api/v2/pixel",
+     "fase": "antes",
+     "tipo": "ping"
+    },
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-DEMO000000&gtm=45je6c10h2z8d_G-DEMO000000za208xf1&_p=1796221438929&gcs=G111&gcd=13t3t3l3l5l1&npa=0&dma=0&cid=283217851.1796221447&frm=0&pscdl=noapi&rcb=19&sr=1280x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=es-es&_s=1&tag_exp=115938466~115938468~119404697~120385422~121246026~121246034&sid=1796221447&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Ftienda%2Fmala%2F&dt=Moda%20Guayac%C3%A1n%20(demo)%20%C2%B7%20versi%C3%B3n%20con%20fallos&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=8721",
+     "fase": "antes",
+     "tipo": "fetch"
+    },
+    {
+     "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+     "fase": "antes",
+     "tipo": "ping"
+    }
+   ],
+   "cookies_antes": [
+    {
+     "nombre": "_ttp",
+     "dominio": ".tiktok.com"
+    },
+    {
+     "nombre": "_ga_DEMO000000",
+     "dominio": "127.0.0.1"
+    },
+    {
+     "nombre": "_ga",
+     "dominio": "127.0.0.1"
+    }
+   ],
+   "cookies_despues": null,
+   "localstorage": [],
+   "consent_antes": [
+    {
+     "accion": "default",
+     "valores": {
+      "ad_storage": "granted",
+      "analytics_storage": "granted"
+     }
+    }
+   ],
+   "consent_despues": null,
+   "enlace_no_vender": false
+  },
+  "rechazar": {
+   "escenario": "rechazar",
+   "gpc": false,
+   "url": "http://127.0.0.1:4391/tienda/mala/",
+   "cmp": null,
+   "botones": {
+    "aceptar": {
+     "texto": "¡Aceptar y continuar!",
+     "area": 9131,
+     "alto": 45,
+     "fuente": 16,
+     "fondo": "rgb(91, 63, 140)",
+     "color": "rgb(255, 255, 255)",
+     "borde": true,
+     "selector": "#b-aceptar"
+    },
+    "config": {
+     "texto": "configurar",
+     "area": 1350,
+     "alto": 22,
+     "fuente": 12,
+     "fondo": "rgba(0, 0, 0, 0)",
+     "color": "rgb(169, 154, 134)",
+     "borde": false,
+     "selector": "#b-config"
+    }
+   },
+   "clic": {
+    "pulsado": "rechazar",
+    "primera_capa": false
+   },
+   "peticiones": [
+    {
+     "url": "http://127.0.0.1:4391/tienda/mala/",
+     "fase": "antes",
+     "tipo": "document"
+    },
+    {
+     "url": "http://127.0.0.1:4391/tienda/comun/tienda.css",
+     "fase": "antes",
+     "tipo": "stylesheet"
+    },
+    {
+     "url": "http://127.0.0.1:4391/tienda/mala/marketing.js",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "https://www.googletagmanager.com/gtag/js?id=G-DEMO000000",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "https://connect.facebook.net/en_US/fbevents.js",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=CDEMO0000000000000000&lib=ttq",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "http://127.0.0.1:4391/fonts/Karla-400.woff2",
+     "fase": "antes",
+     "tipo": "font"
+    },
+    {
+     "url": "http://127.0.0.1:4391/fonts/LibreBodoni-700.woff2",
+     "fase": "antes",
+     "tipo": "font"
+    },
+    {
+     "url": "http://127.0.0.1:4391/fonts/Karla-700.woff2",
+     "fase": "antes",
+     "tipo": "font"
+    },
+    {
+     "url": "https://analytics.tiktok.com/i18n/pixel/static/main.MTUyMzg1YjAxMA.js",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "https://analytics.tiktok.com/i18n/pixel/static/identify_f7846436.js",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "https://analytics-ipv6.tiktokw.us/ipv6/enrich_ipv6",
+     "fase": "antes",
+     "tipo": "ping"
+    },
+    {
+     "url": "https://analytics.tiktok.com/api/v2/pixel",
+     "fase": "antes",
+     "tipo": "ping"
+    },
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-DEMO000000&gtm=45je6bi1z8d_G-DEMO000000za208xf1&_p=1796221452056&gcs=G111&gcd=13t3t3l3l5l1&npa=0&dma=0&cid=1129844709.1796221453&frm=0&pscdl=noapi&rcb=1&sr=1280x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=es-es&_s=1&tag_exp=115938466~115938468~119404696~120385423~121246026~121246034&sid=1796221452&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Ftienda%2Fmala%2F&dt=Moda%20Guayac%C3%A1n%20(demo)%20%C2%B7%20versi%C3%B3n%20con%20fallos&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=876",
+     "fase": "antes",
+     "tipo": "fetch"
+    },
+    {
+     "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+     "fase": "antes",
+     "tipo": "ping"
+    },
+    {
+     "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+     "fase": "despues",
+     "tipo": "ping"
+    }
+   ],
+   "cookies_antes": [
+    {
+     "nombre": "_ttp",
+     "dominio": ".tiktok.com"
+    },
+    {
+     "nombre": "_ga_DEMO000000",
+     "dominio": "127.0.0.1"
+    },
+    {
+     "nombre": "_ga",
+     "dominio": "127.0.0.1"
+    }
+   ],
+   "cookies_despues": [
+    {
+     "nombre": "_ttp",
+     "dominio": ".tiktok.com"
+    },
+    {
+     "nombre": "_ga_DEMO000000",
+     "dominio": "127.0.0.1"
+    },
+    {
+     "nombre": "_ga",
+     "dominio": "127.0.0.1"
+    }
+   ],
+   "localstorage": [
+    "cookies-mala"
+   ],
+   "consent_antes": [
+    {
+     "accion": "default",
+     "valores": {
+      "ad_storage": "granted",
+      "analytics_storage": "granted"
+     }
+    }
+   ],
+   "consent_despues": [
+    {
+     "accion": "default",
+     "valores": {
+      "ad_storage": "granted",
+      "analytics_storage": "granted"
+     }
+    }
+   ],
+   "enlace_no_vender": false
+  },
+  "aceptar": {
+   "escenario": "aceptar",
+   "gpc": false,
+   "url": "http://127.0.0.1:4391/tienda/mala/",
+   "cmp": null,
+   "botones": {
+    "aceptar": {
+     "texto": "¡Aceptar y continuar!",
+     "area": 9131,
+     "alto": 45,
+     "fuente": 16,
+     "fondo": "rgb(91, 63, 140)",
+     "color": "rgb(255, 255, 255)",
+     "borde": true,
+     "selector": "#b-aceptar"
+    },
+    "config": {
+     "texto": "configurar",
+     "area": 1350,
+     "alto": 22,
+     "fuente": 12,
+     "fondo": "rgba(0, 0, 0, 0)",
+     "color": "rgb(169, 154, 134)",
+     "borde": false,
+     "selector": "#b-config"
+    }
+   },
+   "clic": {
+    "pulsado": "¡Aceptar y continuar!",
+    "primera_capa": true
+   },
+   "peticiones": [
+    {
+     "url": "http://127.0.0.1:4391/tienda/mala/",
+     "fase": "antes",
+     "tipo": "document"
+    },
+    {
+     "url": "http://127.0.0.1:4391/tienda/comun/tienda.css",
+     "fase": "antes",
+     "tipo": "stylesheet"
+    },
+    {
+     "url": "http://127.0.0.1:4391/tienda/mala/marketing.js",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "https://www.googletagmanager.com/gtag/js?id=G-DEMO000000",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "https://connect.facebook.net/en_US/fbevents.js",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=CDEMO0000000000000000&lib=ttq",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "http://127.0.0.1:4391/fonts/Karla-400.woff2",
+     "fase": "antes",
+     "tipo": "font"
+    },
+    {
+     "url": "http://127.0.0.1:4391/fonts/LibreBodoni-700.woff2",
+     "fase": "antes",
+     "tipo": "font"
+    },
+    {
+     "url": "http://127.0.0.1:4391/fonts/Karla-700.woff2",
+     "fase": "antes",
+     "tipo": "font"
+    },
+    {
+     "url": "https://analytics.tiktok.com/i18n/pixel/static/main.MTUyMzg1YjAxMA.js",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-DEMO000000&gtm=45je6bi1z8d_G-DEMO000000za208xf1&_p=1796221462894&gcs=G111&gcd=13t3t3l3l5l1&npa=0&dma=0&cid=1265788160.1796221464&frm=0&pscdl=noapi&rcb=6&sr=1280x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=es-es&_s=1&tag_exp=115616986~115938465~115938469~118012009~120385423~121246026~121246034&sid=1796221463&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Ftienda%2Fmala%2F&dt=Moda%20Guayac%C3%A1n%20(demo)%20%C2%B7%20versi%C3%B3n%20con%20fallos&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=908",
+     "fase": "antes",
+     "tipo": "fetch"
+    },
+    {
+     "url": "https://analytics.tiktok.com/i18n/pixel/static/identify_f7846436.js",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "https://analytics-ipv6.tiktokw.us/ipv6/enrich_ipv6",
+     "fase": "antes",
+     "tipo": "ping"
+    },
+    {
+     "url": "https://analytics.tiktok.com/api/v2/pixel",
+     "fase": "antes",
+     "tipo": "ping"
+    },
+    {
+     "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+     "fase": "antes",
+     "tipo": "ping"
+    },
+    {
+     "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+     "fase": "despues",
+     "tipo": "ping"
+    }
+   ],
+   "cookies_antes": [
+    {
+     "nombre": "_ttp",
+     "dominio": ".tiktok.com"
+    },
+    {
+     "nombre": "_ga_DEMO000000",
+     "dominio": "127.0.0.1"
+    },
+    {
+     "nombre": "_ga",
+     "dominio": "127.0.0.1"
+    }
+   ],
+   "cookies_despues": [
+    {
+     "nombre": "_ttp",
+     "dominio": ".tiktok.com"
+    },
+    {
+     "nombre": "_ga_DEMO000000",
+     "dominio": "127.0.0.1"
+    },
+    {
+     "nombre": "_ga",
+     "dominio": "127.0.0.1"
+    }
+   ],
+   "localstorage": [
+    "cookies-mala"
+   ],
+   "consent_antes": [
+    {
+     "accion": "default",
+     "valores": {
+      "ad_storage": "granted",
+      "analytics_storage": "granted"
+     }
+    }
+   ],
+   "consent_despues": [
+    {
+     "accion": "default",
+     "valores": {
+      "ad_storage": "granted",
+      "analytics_storage": "granted"
+     }
+    }
+   ],
+   "enlace_no_vender": false
+  },
+  "gpc_sin_interaccion": {
+   "escenario": "gpc_sin_interaccion",
+   "gpc": true,
+   "url": "http://127.0.0.1:4391/tienda/mala/",
+   "cmp": null,
+   "botones": {
+    "aceptar": {
+     "texto": "¡Aceptar y continuar!",
+     "area": 9131,
+     "alto": 45,
+     "fuente": 16,
+     "fondo": "rgb(91, 63, 140)",
+     "color": "rgb(255, 255, 255)",
+     "borde": true,
+     "selector": "#b-aceptar"
+    },
+    "config": {
+     "texto": "configurar",
+     "area": 1350,
+     "alto": 22,
+     "fuente": 12,
+     "fondo": "rgba(0, 0, 0, 0)",
+     "color": "rgb(169, 154, 134)",
+     "borde": false,
+     "selector": "#b-config"
+    }
+   },
+   "clic": null,
+   "peticiones": [
+    {
+     "url": "http://127.0.0.1:4391/tienda/mala/",
+     "fase": "antes",
+     "tipo": "document"
+    },
+    {
+     "url": "http://127.0.0.1:4391/tienda/comun/tienda.css",
+     "fase": "antes",
+     "tipo": "stylesheet"
+    },
+    {
+     "url": "http://127.0.0.1:4391/tienda/mala/marketing.js",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "https://www.googletagmanager.com/gtag/js?id=G-DEMO000000",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "https://connect.facebook.net/en_US/fbevents.js",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=CDEMO0000000000000000&lib=ttq",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "http://127.0.0.1:4391/fonts/Karla-400.woff2",
+     "fase": "antes",
+     "tipo": "font"
+    },
+    {
+     "url": "http://127.0.0.1:4391/fonts/LibreBodoni-700.woff2",
+     "fase": "antes",
+     "tipo": "font"
+    },
+    {
+     "url": "http://127.0.0.1:4391/fonts/Karla-700.woff2",
+     "fase": "antes",
+     "tipo": "font"
+    },
+    {
+     "url": "https://analytics.tiktok.com/i18n/pixel/static/main.MTUyMzg1YjAxMA.js",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "https://analytics.tiktok.com/i18n/pixel/static/identify_f7846436.js",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "https://analytics-ipv6.tiktokw.us/ipv6/enrich_ipv6",
+     "fase": "antes",
+     "tipo": "ping"
+    },
+    {
+     "url": "https://analytics.tiktok.com/api/v2/pixel",
+     "fase": "antes",
+     "tipo": "ping"
+    },
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-DEMO000000&gtm=45je6bi1z8d_G-DEMO000000za208xf1&_p=1796221472851&gcs=G111&gcd=13t3t3l3l5l1&npa=0&dma=0&cid=1610781309.1796221474&frm=0&pscdl=noapi&rcb=4&sr=1280x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=es-es&_s=1&tag_exp=115938465~115938468~120385423~121246026~121246034&sid=1796221473&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Ftienda%2Fmala%2F&dt=Moda%20Guayac%C3%A1n%20(demo)%20%C2%B7%20versi%C3%B3n%20con%20fallos&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=787",
+     "fase": "antes",
+     "tipo": "fetch"
+    },
+    {
+     "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+     "fase": "antes",
+     "tipo": "ping"
+    }
+   ],
+   "cookies_antes": [
+    {
+     "nombre": "_ttp",
+     "dominio": ".tiktok.com"
+    },
+    {
+     "nombre": "_ga_DEMO000000",
+     "dominio": "127.0.0.1"
+    },
+    {
+     "nombre": "_ga",
+     "dominio": "127.0.0.1"
+    }
+   ],
+   "cookies_despues": null,
+   "localstorage": [],
+   "consent_antes": [
+    {
+     "accion": "default",
+     "valores": {
+      "ad_storage": "granted",
+      "analytics_storage": "granted"
+     }
+    }
+   ],
+   "consent_despues": null,
+   "enlace_no_vender": false
+  },
+  "gpc_aceptar": {
+   "escenario": "gpc_aceptar",
+   "gpc": true,
+   "url": "http://127.0.0.1:4391/tienda/mala/",
+   "cmp": null,
+   "botones": {
+    "aceptar": {
+     "texto": "¡Aceptar y continuar!",
+     "area": 9131,
+     "alto": 45,
+     "fuente": 16,
+     "fondo": "rgb(91, 63, 140)",
+     "color": "rgb(255, 255, 255)",
+     "borde": true,
+     "selector": "#b-aceptar"
+    },
+    "config": {
+     "texto": "configurar",
+     "area": 1350,
+     "alto": 22,
+     "fuente": 12,
+     "fondo": "rgba(0, 0, 0, 0)",
+     "color": "rgb(169, 154, 134)",
+     "borde": false,
+     "selector": "#b-config"
+    }
+   },
+   "clic": {
+    "pulsado": "¡Aceptar y continuar!",
+    "primera_capa": true
+   },
+   "peticiones": [
+    {
+     "url": "http://127.0.0.1:4391/tienda/mala/",
+     "fase": "antes",
+     "tipo": "document"
+    },
+    {
+     "url": "http://127.0.0.1:4391/tienda/comun/tienda.css",
+     "fase": "antes",
+     "tipo": "stylesheet"
+    },
+    {
+     "url": "http://127.0.0.1:4391/tienda/mala/marketing.js",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "https://www.googletagmanager.com/gtag/js?id=G-DEMO000000",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "https://connect.facebook.net/en_US/fbevents.js",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "https://analytics.tiktok.com/i18n/pixel/events.js?sdkid=CDEMO0000000000000000&lib=ttq",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "http://127.0.0.1:4391/fonts/Karla-400.woff2",
+     "fase": "antes",
+     "tipo": "font"
+    },
+    {
+     "url": "http://127.0.0.1:4391/fonts/LibreBodoni-700.woff2",
+     "fase": "antes",
+     "tipo": "font"
+    },
+    {
+     "url": "http://127.0.0.1:4391/fonts/Karla-700.woff2",
+     "fase": "antes",
+     "tipo": "font"
+    },
+    {
+     "url": "https://analytics.tiktok.com/i18n/pixel/static/main.MTUyMzg1YjAxMA.js",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-DEMO000000&gtm=45je6bi1z8d_G-DEMO000000za208xf1&_p=1796221478591&gcs=G111&gcd=13t3t3l3l5l1&npa=0&dma=0&cid=2096348524.1796221479&frm=0&pscdl=noapi&rcb=2&sr=1280x900&uaa=x86&uab=64&uafvl=HeadlessChrome%3B159.0.8154.6%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.6&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=es-es&_s=1&tag_exp=115938465~115938469~120385422~121246026~121246034~124324575~124324583&sid=1796221479&sct=1&seg=0&dl=http%3A%2F%2F127.0.0.1%2Ftienda%2Fmala%2F&dt=Moda%20Guayac%C3%A1n%20(demo)%20%C2%B7%20versi%C3%B3n%20con%20fallos&en=page_view&_fv=1&_nsi=1&_ss=1&_ee=1&tfd=741",
+     "fase": "antes",
+     "tipo": "fetch"
+    },
+    {
+     "url": "https://analytics.tiktok.com/i18n/pixel/static/identify_f7846436.js",
+     "fase": "antes",
+     "tipo": "script"
+    },
+    {
+     "url": "https://analytics-ipv6.tiktokw.us/ipv6/enrich_ipv6",
+     "fase": "antes",
+     "tipo": "ping"
+    },
+    {
+     "url": "https://analytics.tiktok.com/api/v2/pixel",
+     "fase": "antes",
+     "tipo": "ping"
+    },
+    {
+     "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+     "fase": "antes",
+     "tipo": "ping"
+    },
+    {
+     "url": "https://analytics.tiktok.com/api/v2/pixel/act",
+     "fase": "despues",
+     "tipo": "ping"
+    }
+   ],
+   "cookies_antes": [
+    {
+     "nombre": "_ttp",
+     "dominio": ".tiktok.com"
+    },
+    {
+     "nombre": "_ga_DEMO000000",
+     "dominio": "127.0.0.1"
+    },
+    {
+     "nombre": "_ga",
+     "dominio": "127.0.0.1"
+    }
+   ],
+   "cookies_despues": [
+    {
+     "nombre": "_ttp",
+     "dominio": ".tiktok.com"
+    },
+    {
+     "nombre": "_ga_DEMO000000",
+     "dominio": "127.0.0.1"
+    },
+    {
+     "nombre": "_ga",
+     "dominio": "127.0.0.1"
+    }
+   ],
+   "localstorage": [
+    "cookies-mala"
+   ],
+   "consent_antes": [
+    {
+     "accion": "default",
+     "valores": {
+      "ad_storage": "granted",
+      "analytics_storage": "granted"
+     }
+    }
+   ],
+   "consent_despues": [
+    {
+     "accion": "default",
+     "valores": {
+      "ad_storage": "granted",
+      "analytics_storage": "granted"
+     }
+    }
+   ],
+   "enlace_no_vender": false
+  }
+ }
+}
