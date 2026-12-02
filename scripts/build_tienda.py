@@ -42,8 +42,8 @@ TITULO = {"mala": "versión con fallos", "corregida": "versión corregida"}
 
 
 def page(v: str) -> str:
-    prods = "".join(f'<li class="producto"><div class="foto" style="background:linear-gradient(150deg,{c})" aria-hidden="true"></div>'
-                    f'<h2>{n}</h2><p>{d}</p><p class="precio">{p}</p></li>' for n, d, p, c in PRODUCTOS)
+    prods = "".join(f'<li class="producto"><div class="foto f{k}" aria-hidden="true"></div>'
+                    f'<h2>{n}</h2><p>{d}</p><p class="precio">{p}</p></li>' for k, (n, d, p, c) in enumerate(PRODUCTOS))
     return f"""<!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Moda Guayacán (demo) · {TITULO[v]}</title><meta name="robots" content="noindex">
@@ -51,7 +51,7 @@ def page(v: str) -> str:
 <body><aside class="aviso-demo" aria-label="Aviso de demo"><p>Tienda inventada para demostrar el verificador de consentimiento · {TITULO[v]} · En esta copia publicada el navegador bloquea todos los scripts de terceros (CSP), así que nadie es rastreado; el escáner se prueba en local. · <a href="/es/">volver al caso</a></p></aside>
 <header class="tienda"><a class="marca" href="./">Moda Guayacán</a><nav aria-label="Principal"><ul><li><a href="#novedades">Novedades</a></li><li><a href="#novedades">Mujer</a></li><li><a href="#novedades">Hombre</a></li></ul></nav></header>
 <main><section class="portada"><h1>Lino, guano y flor de guayacán</h1><p>Ropa ligera hecha en el Caribe para el verano de Madrid.</p></section>
-<h2 id="novedades" class="portada" style="padding:24px 0 0;background:none;font:700 1.6rem 'Libre Bodoni',serif;margin:0">Novedades</h2>
+<h2 id="novedades" class="novedades">Novedades</h2>
 <ul class="productos">{prods}</ul></main>
 <footer class="tienda">{PIE[v]}</footer>
 {BANNER[v]}
@@ -59,7 +59,18 @@ def page(v: str) -> str:
 """
 
 
+def css_fotos() -> str:
+    return "".join(f".f{k}{{background:linear-gradient(150deg,{c})}}" for k, (_, _, _, c) in enumerate(PRODUCTOS))
+
+
 def main():
+    css = ROOT / "tienda" / "comun" / "tienda.css"
+    base = css.read_text(encoding="utf-8").split("/* fotos (generado) */")[0].rstrip()
+    css.write_text(base + "
+/* fotos (generado) */
+" + css_fotos() + "
+.novedades{text-align:center;padding:24px 0 0;font:700 1.6rem 'Libre Bodoni',serif;margin:0}
+", encoding="utf-8")
     for v in ("mala", "corregida"):
         (ROOT / "tienda" / v / "index.html").write_text(page(v), encoding="utf-8")
     print("tienda lista")
