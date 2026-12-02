@@ -66,11 +66,8 @@ def css_fotos() -> str:
 def main():
     css = ROOT / "tienda" / "comun" / "tienda.css"
     base = css.read_text(encoding="utf-8").split("/* fotos (generado) */")[0].rstrip()
-    css.write_text(base + "
-/* fotos (generado) */
-" + css_fotos() + "
-.novedades{text-align:center;padding:24px 0 0;font:700 1.6rem 'Libre Bodoni',serif;margin:0}
-", encoding="utf-8")
+    extra = ".novedades{text-align:center;padding:24px 0 0;font:700 1.6rem 'Libre Bodoni',serif;margin:0}"
+    css.write_text(f"{base}\n/* fotos (generado) */\n{css_fotos()}\n{extra}\n", encoding="utf-8")
     for v in ("mala", "corregida"):
         (ROOT / "tienda" / v / "index.html").write_text(page(v), encoding="utf-8")
     print("tienda lista")

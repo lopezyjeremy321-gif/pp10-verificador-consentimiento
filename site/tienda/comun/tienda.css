@@ -41,3 +41,6 @@ footer.tienda button.enlace{background:none;border:0;padding:0;font:inherit;colo
 .panel label{display:flex;gap:8px;align-items:center;margin:6px 0}
 .gpc{background:var(--accent-soft);padding:8px 10px;border-radius:6px}
 [hidden]{display:none!important}
+/* fotos (generado) */
+.f0{background:linear-gradient(150deg,#6b4a33,#b98b5f)}.f1{background:linear-gradient(150deg,#5b3f8c,#b89ad8)}.f2{background:linear-gradient(150deg,#2f6b3a,#8cbf7a)}.f3{background:linear-gradient(150deg,#8a6a2b,#e2c27a)}.f4{background:linear-gradient(150deg,#7a3b2e,#d58b6e)}.f5{background:linear-gradient(150deg,#3d4a5c,#93a6c2)}
+.novedades{text-align:center;padding:24px 0 0;font:700 1.6rem 'Libre Bodoni',serif;margin:0}
