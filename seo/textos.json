@@ -1,0 +1,10 @@
+{
+  "/": {
+    "title": "Cookie consent checker: Consent Mode v2 and GPC scan",
+    "description": "Free scan showing whether Google, Meta and TikTok tags fire before consent and whether reject and GPC are respected. Fixes from US$600. Not legal advice."
+  },
+  "/es/": {
+    "title": "Verificador de cookies y consentimiento: Consent Mode v2",
+    "description": "Escaneo gratis: si Google, Meta y TikTok se disparan antes del consentimiento y si se respetan rechazo y GPC. Arreglo desde US$600. No es asesoría legal."
+  }
+}
