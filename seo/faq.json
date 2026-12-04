@@ -23,6 +23,182 @@
     {
       "q": "Do you need access to my site to run the scan?",
       "a": "No, the scan is passive: it only visits public pages as a visitor and clicks the banner buttons. Client sites are scanned with written permission."
+    },
+    {
+      "q": "What is Google Consent Mode v2 and what changed from version 1?",
+      "a": "It is the way Google tags adjust their behavior to the visitor's consent choices. Version 2 adds two signals, ad_user_data and ad_personalization, to the existing ad_storage and analytics_storage."
+    },
+    {
+      "q": "Why do ad_user_data and ad_personalization matter for my Google Ads audiences?",
+      "a": "The page notes they have been required to use Google audiences in the EEA since March 2024. The broken demo store was missing both, one of its seven findings."
+    },
+    {
+      "q": "What is the difference between basic and advanced Consent Mode?",
+      "a": "In basic mode no Google tag loads until the visitor chooses; in advanced mode tags load and send cookieless pings before consent. The corrected demo uses basic mode, aiming for zero marketing third parties before a choice."
+    },
+    {
+      "q": "Is advanced Consent Mode illegal in Europe?",
+      "a": "Not necessarily; it can be acceptable in some cases, but that depends on your situation and your lawyer. This project simply uses the stricter criterion of nothing from marketing before the choice."
+    },
+    {
+      "q": "What should Consent Mode defaults look like on a store that sells in the EU?",
+      "a": "In the corrected demo store, all four signals start as denied and only the visitor's click switches them to granted. The broken store had them granted by default."
+    },
+    {
+      "q": "How does the scanner read my Consent Mode configuration?",
+      "a": "In two places: the page's dataLayer, with the default and update commands for the four v2 signals, and the gcs parameter that Google requests carry."
+    },
+    {
+      "q": "What is the Global Privacy Control signal?",
+      "a": "A browser setting that tells websites the visitor does not want their data sold or shared. It reaches the site as the Sec-GPC: 1 header and as navigator.globalPrivacyControl set to true."
+    },
+    {
+      "q": "Do I have to honor Global Privacy Control if I sell to customers in California?",
+      "a": "The page notes that California and other US states require it. Whether it applies to your business is something to confirm with your lawyer; the scan only shows whether your site respects it."
+    },
+    {
+      "q": "How should my store react when a visitor's browser sends GPC?",
+      "a": "Read navigator.globalPrivacyControl and, if it is true, keep advertising denied and do not load Meta or TikTok. The corrected demo also shows the visitor a notice that GPC was detected."
+    },
+    {
+      "q": "How does the scanner simulate a visitor with GPC turned on?",
+      "a": "The same way a browser sends it: it sets navigator.globalPrivacyControl to true and adds the Sec-GPC: 1 header, once without touching the banner and once accepting."
+    },
+    {
+      "q": "Why should the Reject button be on the first layer of the cookie banner?",
+      "a": "Because the page notes that the Spanish data protection agency (AEPD) and the EDPB expect rejecting to be as easy as accepting. The fix is Reject all next to Accept all on the first screen."
+    },
+    {
+      "q": "How does the scanner decide whether Reject has the same weight as Accept?",
+      "a": "It finds the buttons by their text in Spanish or English, or by the selectors of 8 known consent managers, and compares their area, font size and padding."
+    },
+    {
+      "q": "Is continuing to browse a valid way to accept cookies?",
+      "a": "European guidance generally does not treat scrolling or continued browsing as valid consent; the broken demo banner used that wording on purpose. This is not legal advice."
+    },
+    {
+      "q": "Why do Meta and TikTok pixels fire before the visitor accepts cookies?",
+      "a": "Usually because they are pasted straight into the page HTML instead of being loaded by the consent manager. That is how the broken demo store was built, and it fired 3 trackers before any choice."
+    },
+    {
+      "q": "How do I stop marketing tags from loading before consent?",
+      "a": "Load Google, Meta and TikTok only through the consent manager, with consent triggers in Google Tag Manager or blocking by the CMP, never directly in the page HTML."
+    },
+    {
+      "q": "My banner has a Reject button but the pixels keep firing. Why?",
+      "a": "Rejecting has to leave Consent Mode denied, and the Meta and TikTok tags need a marketing consent condition. In the broken demo, TikTok still fired after the visitor clicked Reject."
+    },
+    {
+      "q": "What is a consent management platform?",
+      "a": "A CMP is the tool behind the cookie banner that records the visitor's choice and passes it to the tags. The scanner recognizes 8 consent managers."
+    },
+    {
+      "q": "Which trackers can the consent scanner recognize?",
+      "a": "It compares every third-party request and cookie with a signature base of 20 advertising and analytics providers, including Google Analytics 4 and Tag Manager, Meta Pixel and TikTok Pixel."
+    },
+    {
+      "q": "What findings did the report list for the broken demo store?",
+      "a": "Seven, five of them high: trackers before any choice, no Reject on the first layer, Consent Mode granted by default, trackers after Reject and GPC ignored; plus missing v2 signals and no Do not sell link."
+    },
+    {
+      "q": "What does the cookie consent report I receive look like?",
+      "a": "A PDF in Spanish and English with plain-language evidence for each finding, its severity and the exact fix. The page links sample reports for the broken and the corrected store."
+    },
+    {
+      "q": "What is the difference between the free scan and the full report?",
+      "a": "The free scan is a two-page PDF used to show whether something fails; the full report covers all five scenarios with evidence and fixes. Both have samples linked on the page."
+    },
+    {
+      "q": "What does the cookie banner fix include besides the scan?",
+      "a": "Google Tag Manager, Consent Mode v2, your consent manager, Meta and TikTok tags with a consent condition, and a new test in the same five scenarios."
+    },
+    {
+      "q": "What makes a cookie fix cost closer to US$600 or closer to US$1,500?",
+      "a": "The number of tags and sites involved. A single store with a few tags sits at the low end; more tags or more sites move the price up."
+    },
+    {
+      "q": "How do I know the fix actually worked?",
+      "a": "The same five scenarios are run again after the fix. In the demo, trackers before a choice went from 3 to 0, findings from 7 to 0, and ad pixels with GPC from 2 to 0."
+    },
+    {
+      "q": "What happens after the fix if someone adds a new pixel later?",
+      "a": "Each scan is saved with its date and compared with the previous one, listing providers that appeared or disappeared in each scenario and findings that are new or resolved."
+    },
+    {
+      "q": "How long does a consent scan take?",
+      "a": "On the demo store, the five scenarios took 53.7 seconds on the broken version and 41.6 seconds on the corrected one."
+    },
+    {
+      "q": "What acceptance criteria did the corrected demo store pass?",
+      "a": "Six of six: the 3 pixels detected before consent, ignored GPC detected, 0 marketing third parties before a choice on the fixed store, Reject and GPC respected, and everything loading after Accept."
+    },
+    {
+      "q": "Did the demo use real Google, Meta and TikTok scripts?",
+      "a": "Yes, the real scripts with fake IDs, loaded from 127.0.0.1, so the signatures were tested against each provider's real behavior while no data reached a real account."
+    },
+    {
+      "q": "Will I be tracked if I open the broken demo store online?",
+      "a": "No. On the published copy, a Content Security Policy blocks every third-party script, so nobody is tracked; the scanner runs locally."
+    },
+    {
+      "q": "Is the cookie consent scanner open source?",
+      "a": "Yes, the code is on GitHub under the MIT license, with 9 tests."
+    },
+    {
+      "q": "How do I run the consent scanner from the command line?",
+      "a": "Run python -m consent_check escanear followed by the URL and a client name, or use prospectar with a list file to check several sites; only scan sites you have written permission for."
+    },
+    {
+      "q": "Why isn't there a public online version of the scanner where I paste any URL?",
+      "a": "Because scanning third-party sites without permission is not acceptable. Client sites are scanned with written permission instead."
+    },
+    {
+      "q": "Can the scanner see a cookie banner inside an iframe or shadow DOM?",
+      "a": "Not always: banners inside iframes or shadow DOM from unknown consent managers may need a selector written for that site."
+    },
+    {
+      "q": "What is server-side tagging and why does it hide trackers from a scan?",
+      "a": "With server-side Google Tag Manager, the browser sends data to your own tag server, which forwards it to the vendors. A browser scan only sees the first hop, so it needs access to that server."
+    },
+    {
+      "q": "Which privacy laws is the consent scan aimed at?",
+      "a": "It is built for online stores in the EU and in US states with a privacy law, with GDPR, Spain's LSSI and California's CPRA in mind. It shows what a browser sees and is not legal advice."
+    },
+    {
+      "q": "What is Spain's LSSI and what does it have to do with cookies?",
+      "a": "The LSSI is Spain's law on information society services, and it contains the rule on cookies and similar technologies that the AEPD enforces. Your lawyer can tell you how it applies to your store."
+    },
+    {
+      "q": "What is the Do not sell or share my personal information link?",
+      "a": "It is a footer link some US states ask for, which should switch off advertising for that visitor. The scan checks that it exists; the broken demo lacked it."
+    },
+    {
+      "q": "What does a cookie banner that respects the visitor look like?",
+      "a": "In the corrected demo, Accept all and Reject all are the same size on the first screen, Choose opens the detail, and a notice appears if the browser sends GPC."
+    },
+    {
+      "q": "What did the broken banner do wrong visually?",
+      "a": "Accept was big and Reject was hidden behind a tiny configure link, which is the pattern the scanner flags when it compares the two buttons."
+    },
+    {
+      "q": "Who is the cookie consent check designed for?",
+      "a": "For someone like the e-commerce manager of a Madrid fashion store who installed a cookie banner two years ago and never checked whether Meta still fires before the click."
+    },
+    {
+      "q": "Is Moda Guayacán a real store?",
+      "a": "No. It is an invented fashion store with two versions, broken and corrected, and its Google, Meta and TikTok IDs are fake."
+    },
+    {
+      "q": "How do I request the free scan for my store?",
+      "a": "Use the button on the page to ask for a free scan or book 15 minutes; you can also write by email or WhatsApp. Work is done from the Dominican Republic (UTC-4)."
+    },
+    {
+      "q": "Why is the scan free and the fix paid instead of a monthly subscription?",
+      "a": "Because the scan is the way to show whether the banner fails, and the work worth paying for is fixing it. Nobody wants another subscription just to learn their banner is broken."
+    },
+    {
+      "q": "Is the case study page itself accessible?",
+      "a": "Yes. axe found 0 WCAG 2.2 AA violations on the English and Spanish pages and the corrected store, in light and dark mode."
     }
   ],
   "/es/": [
@@ -49,6 +225,182 @@
     {
       "q": "¿Necesitas acceso a mi sitio para hacer el escaneo?",
       "a": "No, el escaneo es pasivo: solo visita páginas públicas como un visitante y pulsa los botones del banner. Los sitios de clientes se escanean con permiso por escrito."
+    },
+    {
+      "q": "¿Qué es Google Consent Mode v2 y qué cambió respecto a la versión 1?",
+      "a": "Es la forma en que las etiquetas de Google ajustan su comportamiento a la elección de consentimiento del visitante. La versión 2 añade dos señales, ad_user_data y ad_personalization, a las ya existentes ad_storage y analytics_storage."
+    },
+    {
+      "q": "¿Por qué importan ad_user_data y ad_personalization para mis audiencias de Google Ads?",
+      "a": "La página indica que son obligatorias para usar audiencias de Google en el EEE desde marzo de 2024. A la tienda demo rota le faltaban las dos, uno de sus siete hallazgos."
+    },
+    {
+      "q": "¿Qué diferencia hay entre Consent Mode básico y avanzado?",
+      "a": "En el modo básico ninguna etiqueta de Google carga hasta que el visitante elige; en el avanzado cargan y envían pings sin cookies antes del consentimiento. La demo corregida usa el básico, con el criterio de cero terceros de marketing antes de elegir."
+    },
+    {
+      "q": "¿Consent Mode avanzado es ilegal en Europa?",
+      "a": "No necesariamente; puede ser aceptable en algunos casos, pero eso depende de tu situación y de tu abogado. Este proyecto usa sin más el criterio más estricto: nada de marketing antes de elegir."
+    },
+    {
+      "q": "¿Cómo deberían quedar los valores por defecto de Consent Mode en una tienda que vende en la UE?",
+      "a": "En la tienda demo corregida, las cuatro señales empiezan en denied y solo el clic del visitante las cambia a granted. La tienda rota las tenía concedidas por defecto."
+    },
+    {
+      "q": "¿Cómo lee el escáner mi configuración de Consent Mode?",
+      "a": "En dos sitios: el dataLayer de la página, con los comandos default y update de las cuatro señales v2, y el parámetro gcs que llevan las peticiones de Google."
+    },
+    {
+      "q": "¿Qué es la señal Global Privacy Control?",
+      "a": "Un ajuste del navegador que indica a los sitios que el visitante no quiere que se vendan ni se compartan sus datos. Llega al sitio como la cabecera Sec-GPC: 1 y como navigator.globalPrivacyControl igual a true."
+    },
+    {
+      "q": "¿Tengo que respetar Global Privacy Control si vendo a clientes de California?",
+      "a": "La página indica que California y otros estados lo exigen. Si te aplica a tu negocio hay que confirmarlo con tu abogado; el escaneo solo muestra si tu sitio lo respeta."
+    },
+    {
+      "q": "¿Cómo debería reaccionar mi tienda cuando el navegador del visitante envía GPC?",
+      "a": "Leer navigator.globalPrivacyControl y, si es true, dejar la publicidad denegada y no cargar Meta ni TikTok. La demo corregida además muestra al visitante un aviso de que detectó GPC."
+    },
+    {
+      "q": "¿Cómo simula el escáner a un visitante con GPC activado?",
+      "a": "Igual que lo envía un navegador: pone navigator.globalPrivacyControl en true y añade la cabecera Sec-GPC: 1, una vez sin tocar el banner y otra aceptando."
+    },
+    {
+      "q": "¿Por qué el botón «Rechazar» debe estar en la primera capa del banner de cookies?",
+      "a": "Porque, como recoge la página, la AEPD y el CEPD esperan que rechazar sea tan fácil como aceptar. El arreglo es poner «Rechazar todo» junto a «Aceptar todo» en la primera pantalla."
+    },
+    {
+      "q": "¿Cómo decide el escáner si «Rechazar» tiene el mismo peso que «Aceptar»?",
+      "a": "Encuentra los botones por su texto en español o inglés, o por los selectores de 8 gestores de consentimiento conocidos, y compara su área, tamaño de letra y relleno."
+    },
+    {
+      "q": "¿Seguir navegando es una forma válida de aceptar cookies?",
+      "a": "Las guías europeas en general no consideran que hacer scroll o seguir navegando sea un consentimiento válido; el banner de la tienda rota usaba esa fórmula a propósito. Esto no es asesoría legal."
+    },
+    {
+      "q": "¿Por qué los píxeles de Meta y TikTok se disparan antes de que el visitante acepte las cookies?",
+      "a": "Normalmente porque están pegados directamente en el HTML de la página en lugar de cargarlos el gestor de consentimiento. Así estaba hecha la tienda demo rota, que disparaba 3 trackers antes de cualquier elección."
+    },
+    {
+      "q": "¿Cómo evito que las etiquetas de marketing carguen antes del consentimiento?",
+      "a": "Carga Google, Meta y TikTok solo desde el gestor de consentimiento, con activadores de consentimiento en Google Tag Manager o bloqueo del CMP, nunca directamente en el HTML de la página."
+    },
+    {
+      "q": "Mi banner tiene botón «Rechazar» pero los píxeles siguen disparándose. ¿Por qué?",
+      "a": "Rechazar tiene que dejar Consent Mode en denied, y las etiquetas de Meta y TikTok necesitan una condición de consentimiento de marketing. En la tienda demo rota, TikTok seguía disparándose después de pulsar «Rechazar»."
+    },
+    {
+      "q": "¿Qué es una plataforma de gestión del consentimiento (CMP)?",
+      "a": "Un CMP es la herramienta detrás del banner de cookies que guarda la elección del visitante y se la pasa a las etiquetas. El escáner reconoce 8 gestores de consentimiento."
+    },
+    {
+      "q": "¿Qué trackers reconoce el escáner de consentimiento?",
+      "a": "Compara cada petición a terceros y cada cookie con una base de firmas de 20 proveedores de publicidad y analítica, entre ellos Google Analytics 4 y Tag Manager, Meta Pixel y TikTok Pixel."
+    },
+    {
+      "q": "¿Qué hallazgos encontró el informe en la tienda demo rota?",
+      "a": "Siete, cinco de gravedad alta: trackers antes de elegir, sin «Rechazar» en la primera capa, Consent Mode concedido por defecto, trackers tras rechazar y GPC ignorado; más señales v2 faltantes y sin enlace «No vender»."
+    },
+    {
+      "q": "¿Cómo es el informe de consentimiento de cookies que recibo?",
+      "a": "Un PDF en español e inglés con la evidencia de cada hallazgo en lenguaje llano, su gravedad y el arreglo exacto. La página enlaza informes de ejemplo de la tienda rota y de la corregida."
+    },
+    {
+      "q": "¿Qué diferencia hay entre el escaneo gratis y el informe completo?",
+      "a": "El escaneo gratis es un PDF de dos páginas para ver si algo falla; el informe completo cubre los cinco escenarios con evidencia y arreglos. Hay ejemplos de los dos enlazados en la página."
+    },
+    {
+      "q": "¿Qué incluye la corrección del banner de cookies además del escaneo?",
+      "a": "Google Tag Manager, Consent Mode v2, tu gestor de consentimiento, etiquetas de Meta y TikTok con condición de consentimiento y una nueva prueba en los mismos cinco escenarios."
+    },
+    {
+      "q": "¿Qué hace que la corrección de cookies cueste cerca de US$600 o cerca de US$1.500?",
+      "a": "El número de etiquetas y de sitios. Una sola tienda con pocas etiquetas queda en la parte baja; más etiquetas o más sitios suben el precio."
+    },
+    {
+      "q": "¿Cómo sé que la corrección funcionó de verdad?",
+      "a": "Se vuelven a pasar los mismos cinco escenarios después del arreglo. En la demo, los trackers antes de elegir pasaron de 3 a 0, los hallazgos de 7 a 0 y los píxeles de publicidad con GPC de 2 a 0."
+    },
+    {
+      "q": "¿Qué pasa después de la corrección si alguien añade un píxel nuevo más adelante?",
+      "a": "Cada escaneo se guarda con su fecha y se compara con el anterior: lista los proveedores que aparecieron o desaparecieron en cada escenario y los hallazgos nuevos o resueltos."
+    },
+    {
+      "q": "¿Cuánto tarda un escaneo de consentimiento?",
+      "a": "En la tienda demo, los cinco escenarios tardaron 53,7 segundos en la versión rota y 41,6 en la corregida."
+    },
+    {
+      "q": "¿Qué criterios de aceptación cumplió la tienda demo corregida?",
+      "a": "Seis de seis: los 3 píxeles detectados antes del consentimiento, GPC ignorado detectado, 0 terceros de marketing antes de elegir en la corregida, rechazo y GPC respetados y todo cargando al aceptar."
+    },
+    {
+      "q": "¿La demo usó los scripts reales de Google, Meta y TikTok?",
+      "a": "Sí, los scripts reales con identificadores falsos, cargados desde 127.0.0.1, así que las firmas se probaron contra el comportamiento real de cada proveedor sin que llegara ningún dato a una cuenta real."
+    },
+    {
+      "q": "¿Me rastrean si abro la tienda demo rota en línea?",
+      "a": "No. En la copia publicada, una Content Security Policy bloquea todo script de terceros, así que nadie es rastreado; el escáner se ejecuta en local."
+    },
+    {
+      "q": "¿El escáner de consentimiento de cookies es de código abierto?",
+      "a": "Sí, el código está en GitHub con licencia MIT y tiene 9 pruebas."
+    },
+    {
+      "q": "¿Cómo ejecuto el escáner de consentimiento desde la línea de comandos?",
+      "a": "Ejecuta python -m consent_check escanear seguido de la URL y un nombre de cliente, o usa prospectar con un archivo de lista para revisar varios sitios; solo escanea sitios con permiso por escrito."
+    },
+    {
+      "q": "¿Por qué no hay una versión en línea del escáner donde pegar cualquier URL?",
+      "a": "Porque escanear sitios de terceros sin permiso no es aceptable. Los sitios de clientes se escanean con permiso por escrito."
+    },
+    {
+      "q": "¿El escáner ve un banner de cookies dentro de un iframe o un shadow DOM?",
+      "a": "No siempre: los banners dentro de iframes o shadow DOM de gestores desconocidos pueden necesitar un selector escrito para ese sitio."
+    },
+    {
+      "q": "¿Qué es el etiquetado del lado del servidor y por qué oculta trackers a un escaneo?",
+      "a": "Con Google Tag Manager del lado del servidor, el navegador envía los datos a tu propio servidor de etiquetas, que los reenvía a los proveedores. Un escaneo desde el navegador solo ve el primer salto, así que hace falta acceso a ese servidor."
+    },
+    {
+      "q": "¿A qué leyes de privacidad apunta el escaneo de consentimiento?",
+      "a": "Está pensado para tiendas online de la UE y de estados de EE. UU. con ley de privacidad, con el RGPD, la LSSI y la CPRA en mente. Muestra lo que ve un navegador y no es asesoría legal."
+    },
+    {
+      "q": "¿Qué es la LSSI y qué tiene que ver con las cookies?",
+      "a": "La LSSI es la ley española de servicios de la sociedad de la información e incluye la norma sobre cookies y tecnologías similares que aplica la AEPD. Tu abogado puede decirte cómo se aplica a tu tienda."
+    },
+    {
+      "q": "¿Qué es el enlace «No vender ni compartir mis datos personales»?",
+      "a": "Es un enlace en el pie que piden algunos estados de EE. UU. y que debe desactivar la publicidad para ese visitante. El escaneo comprueba que exista; a la tienda demo rota le faltaba."
+    },
+    {
+      "q": "¿Cómo es un banner de cookies que respeta al visitante?",
+      "a": "En la demo corregida, «Aceptar todo» y «Rechazar todo» tienen el mismo tamaño en la primera pantalla, «Elegir» abre el detalle y aparece un aviso si el navegador envía GPC."
+    },
+    {
+      "q": "¿Qué hacía mal a la vista el banner roto?",
+      "a": "«Aceptar» era grande y «rechazar» quedaba escondido tras un «configurar» diminuto, que es el patrón que el escáner marca al comparar los dos botones."
+    },
+    {
+      "q": "¿Para quién está pensado el escaneo de consentimiento de cookies?",
+      "a": "Para alguien como la responsable de e-commerce de una tienda de moda en Madrid que instaló un banner de cookies hace dos años y nunca comprobó si Meta sigue disparándose antes del clic."
+    },
+    {
+      "q": "¿Moda Guayacán es una tienda real?",
+      "a": "No. Es una tienda de moda inventada con dos versiones, rota y corregida, y sus identificadores de Google, Meta y TikTok son falsos."
+    },
+    {
+      "q": "¿Cómo pido el escaneo gratis de mi tienda?",
+      "a": "Usa el botón de la página para pedir el escaneo gratis o agenda 15 minutos; también puedes escribir por correo o WhatsApp. Se trabaja desde República Dominicana (UTC-4)."
+    },
+    {
+      "q": "¿Por qué el escaneo es gratis y la corrección se paga, en lugar de una suscripción mensual?",
+      "a": "Porque el escaneo sirve para mostrar si el banner falla, y el trabajo que vale la pena pagar es arreglarlo. Nadie quiere otra suscripción solo para saber que su banner falla."
+    },
+    {
+      "q": "¿La página del caso es accesible?",
+      "a": "Sí. axe encontró 0 violaciones de WCAG 2.2 AA en las páginas en inglés y en español y en la tienda corregida, en modo claro y oscuro."
     }
   ]
 }
