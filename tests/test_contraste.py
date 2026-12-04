@@ -14,8 +14,8 @@ def ratio(a, b):
 
 
 PAIRS = {
-    "texto": ("#1b1310", "#fbf8f2"), "apagado": ("#5a463b", "#ffffff"), "apagado sobre masa": ("#5a463b", "#fbf8f2"), "enlace": ("#1f4fc4", "#fbf8f2"),
-    "malo": ("#a3261d", "#ffffff"), "bueno": ("#1f6b3d", "#ffffff"), "héroe": ("#fbf8f2", "#1b1310"), "héroe apagado": ("#d9ccbb", "#1b1310"),
+    "texto": ("#1b1310", "#f6f7f9"), "apagado": ("#5a463b", "#ffffff"), "apagado sobre masa": ("#5a463b", "#f6f7f9"), "enlace": ("#1f4fc4", "#f6f7f9"),
+    "malo": ("#a3261d", "#ffffff"), "bueno": ("#1f6b3d", "#ffffff"), "héroe": ("#f6f7f9", "#1b1310"), "héroe apagado": ("#d9ccbb", "#1b1310"),
     "chip": ("#c9b2f2", "#1b1310"), "botón": ("#1b1310", "#c9b2f2"),
     "oscuro texto": ("#f6efe6", "#140e0b"), "oscuro apagado": ("#d4c6b6", "#1f1713"), "oscuro malo": ("#ffa79c", "#1f1713"),
     "oscuro bueno": ("#8fe0ac", "#1f1713"), "oscuro enlace": ("#a8bfff", "#1f1713"),

@@ -1,5 +1,5 @@
 # PP10 · Cookie consent checker (trackers before consent, Consent Mode v2, GPC)
-> A free consent scan that shows whether Google, Meta and TikTok fire before the visitor chooses, whether “reject” and the GPC signal are respected, and a fixed-price fix with Google Tag Manager and Consent Mode v2.
+> Free scan: do Google, Meta and TikTok fire before consent, and are reject and GPC respected? Fixes from US$600. Not legal advice. Ask for a free scan.
 
 - Demo store, broken vs fixed: marketing trackers before consent 3 → 0; findings 7 → 0.
 - Five scenarios: untouched, reject, accept, GPC untouched, GPC accept. 20 provider signatures, 8 consent managers.

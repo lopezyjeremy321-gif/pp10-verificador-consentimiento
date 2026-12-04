@@ -23,11 +23,11 @@ NOMBRES = {p["id"]: p["nombre"] for p in F.base()["proveedores"]}
 T = {
     "en": {
         "path": "/", "other": "/es/", "other_label": "Español",
-        "title": "Cookie consent checker: trackers before consent, Consent Mode v2, GPC · PP10",
-        "desc": "A free consent scan that shows whether Google, Meta and TikTok fire before the visitor chooses, whether “reject” and the GPC signal are respected, and a fixed-price fix with Google Tag Manager and Consent Mode v2.",
+        "title": "Cookie consent checker for online stores | Jeiperd",
+        "desc": "Free scan: do Google, Meta and TikTok fire before consent, and are reject and GPC respected? Fixes from US$600. Not legal advice. Ask for a free scan.",
         "skip": "Skip to content", "tag": "PP10 · Consent checker", "chip": "GDPR · ePrivacy · CPRA · Consent Mode v2 · GPC",
-        "h1": "Your cookie banner says “we respect your choice”. Does it?",
-        "hero": "For online stores in the EU and in US states with privacy laws: a free scan visits your site as a visitor in five scenarios and shows which trackers fire before anyone clicks. If something is wrong, I fix it: Google Tag Manager, Consent Mode v2 and your consent manager, tested again in the same five scenarios.",
+        "h1": "Cookie consent checker for online stores: Consent Mode v2 and GPC",
+        "hero": "Your cookie banner says “we respect your choice”. Does it? For online stores in the EU and in US states with privacy laws: a free scan visits your site as a visitor in five scenarios and shows which trackers fire before anyone clicks. If something is wrong, I fix it: Google Tag Manager, Consent Mode v2 and your consent manager, tested again in the same five scenarios.",
         "cta": "Ask for a free scan of your store",
         "res_h": "Measured on a demo store, broken and fixed",
         "res_p": "“Moda Guayacán (demo)” is an invented fashion store with two versions: one built the way many stores are (pixels in the page HTML, “Accept” only, Consent Mode granted by default) and one fixed. The scanner ran against the real Google, Meta and TikTok scripts with fake IDs. Figures from verificacion/resultados.json.",
@@ -61,11 +61,11 @@ T = {
     },
     "es": {
         "path": "/es/", "other": "/", "other_label": "English",
-        "title": "Verificador de consentimiento y cookies: trackers antes de elegir, Consent Mode v2, GPC · PP10",
-        "desc": "Un escaneo gratuito que muestra si Google, Meta y TikTok se disparan antes de que el visitante elija, si se respetan «rechazar» y la señal GPC, y la corrección a precio cerrado con Google Tag Manager y Consent Mode v2.",
+        "title": "Verificador de consentimiento para tiendas | Jeiperd",
+        "desc": "Escaneo gratis: si Google, Meta y TikTok se disparan antes del consentimiento y si se respetan rechazo y GPC. Arreglo desde US$600. Pide tu escaneo.",
         "skip": "Saltar al contenido", "tag": "PP10 · Verificador de consentimiento", "chip": "RGPD · LSSI · CPRA · Consent Mode v2 · GPC",
-        "h1": "Tu banner de cookies dice «respetamos tu elección». ¿Es verdad?",
-        "hero": "Para tiendas online de la UE y de estados de EE. UU. con ley de privacidad: un escaneo gratuito visita tu sitio como un visitante, en cinco escenarios, y muestra qué trackers se disparan antes de que nadie haga clic. Si algo falla, lo arreglo: Google Tag Manager, Consent Mode v2 y tu gestor de consentimiento, probado otra vez en los mismos cinco escenarios.",
+        "h1": "Verificador de consentimiento de cookies para tiendas: Consent Mode v2 y GPC",
+        "hero": "Tu banner de cookies dice «respetamos tu elección». ¿Es verdad? Para tiendas online de la UE y de estados de EE. UU. con ley de privacidad: un escaneo gratuito visita tu sitio como un visitante, en cinco escenarios, y muestra qué trackers se disparan antes de que nadie haga clic. Si algo falla, lo arreglo: Google Tag Manager, Consent Mode v2 y tu gestor de consentimiento, probado otra vez en los mismos cinco escenarios.",
         "cta": "Pide un escaneo gratis de tu tienda",
         "res_h": "Medido en una tienda demo, rota y corregida",
         "res_p": "«Moda Guayacán (demo)» es una tienda de moda inventada con dos versiones: una hecha como muchas tiendas (píxeles en el HTML, solo «Aceptar», Consent Mode concedido por defecto) y otra corregida. El escáner usó los scripts reales de Google, Meta y TikTok con identificadores falsos. Cifras de verificacion/resultados.json.",
@@ -129,24 +129,24 @@ def page(lang: str, res: dict, hall: list[dict]) -> str:
 <title>{E(t["title"])}</title><meta name="description" content="{E(t["desc"])}">
 <link rel="canonical" href="{URL}{t["path"]}"><link rel="alternate" hreflang="en" href="{URL}/"><link rel="alternate" hreflang="es" href="{URL}/es/">
 <meta property="og:title" content="{E(t["title"])}"><meta property="og:description" content="{E(t["desc"])}"><meta property="og:type" content="website">
-<meta property="og:url" content="{URL}{t["path"]}"><meta property="og:image" content="{URL}/media/banner-mala.png"><meta name="theme-color" content="#1b1310">
+<meta property="og:url" content="{URL}{t["path"]}"><meta property="og:image" content="{URL}/media/banner-mala.jpg"><meta name="theme-color" content="#1b1310">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="preload" href="/fonts/Epilogue-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/site.css"><script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script></head>
 <body><a class="skip" href="#main">{t["skip"]}</a>
 <header class="hallmark"><div class="bar"><span class="tag"><span class="sello" aria-hidden="true"></span>{t["tag"]}</span><a href="{t["other"]}" hreflang="{"es" if lang == "en" else "en"}" lang="{"es" if lang == "en" else "en"}">{t["other_label"]}</a></div>
-<div class="hero"><span class="chip">{t["chip"]}</span><h1>{t["h1"]}</h1><p>{E(t["hero"])}</p>
+<div class="hero"><h1>{t["h1"]}</h1><p>{E(t["hero"])}</p>
 <p><a class="cta" href="mailto:{MAIL}?subject={"Free%20consent%20scan" if lang == "en" else "Escaneo%20de%20consentimiento"}">{t["cta"]}</a></p></div></header>
 <main id="main" class="wrap">
 <section aria-labelledby="h-res"><h2 id="h-res">{t["res_h"]}</h2><p class="lead">{E(t["res_p"])}</p><div class="stats">{st}</div>
 <div class="scroll"><table><caption>{t["tbl"]}</caption><thead><tr>{"".join(f'<th scope="col">{x}</th>' for x in t["th"])}</tr></thead><tbody>{filas}</tbody></table></div></section>
 <section aria-labelledby="h-ban"><h2 id="h-ban">{t["ban_h"]}</h2><div class="par">
-<figure><img src="/media/banner-mala.png" width="1280" height="900" alt="" loading="lazy"><figcaption>{E(t["ban_mal"])}</figcaption></figure>
-<figure><img src="/media/banner-corregida.png" width="1280" height="900" alt="" loading="lazy"><figcaption>{E(t["ban_bien"])}</figcaption></figure></div></section>
+<figure><img src="/media/banner-mala.webp" width="1280" height="900" alt="" loading="lazy"><figcaption>{E(t["ban_mal"])}</figcaption></figure>
+<figure><img src="/media/banner-corregida.webp" width="1280" height="900" alt="" loading="lazy"><figcaption>{E(t["ban_bien"])}</figcaption></figure></div></section>
 <section aria-labelledby="h-find"><h2 id="h-find">{t["find_h"]}</h2><ul class="hall">{hs}</ul>
 <h3 class="h-sub">{t["dl_h"]}</h3><ul class="descargas">{dl}</ul></section>
 <section aria-labelledby="h-how"><h2 id="h-how">{t["how_h"]}</h2><ol class="steps">{steps}</ol>
 <h3 class="h-sub">{t["who_h"]}</h3><p>{E(t["who"])}</p></section>
-<section aria-labelledby="h-price"><h2 id="h-price">{t["price_h"]}</h2><p>{E(t["price"])}</p><p><a class="cta" href="{CAL}">{t["book"]}</a></p></section>
+<section aria-labelledby="h-price"><h2 id="h-price">{t["price_h"]}</h2><p>{E(t["price"])}</p><p><a class="link-sec" href="{CAL}">{t["book"]}</a></p></section>
 <section aria-labelledby="h-note"><h2 id="h-note">{t["note_h"]}</h2><ul class="note">{"".join(f"<li>{E(x)}</li>" for x in t["notes"])}</ul>
 <h3 class="h-sub">{t["limits_h"]}</h3><ul>{"".join(f"<li>{E(x)}</li>" for x in t["limits"])}</ul><p>{t["docs"].format(r=REPO)}</p></section>
 </main><footer class="wrap"><p>{t["foot"]} · <a href="mailto:{MAIL}">{MAIL}</a></p></footer></body></html>
@@ -166,9 +166,9 @@ def main():
     shutil.copytree(ROOT / "web" / "fonts", SITE / "fonts")
     for f in ("site.css", "favicon.svg", "vercel.json"):
         shutil.copy(ROOT / "web" / f, SITE / f)
-    (SITE / "media").mkdir()
+    # imágenes ya comprimidas (WebP para <img>, JPG para og:image) en web/media/, generadas desde informes/ejemplo/*/banner.png
+    shutil.copytree(ROOT / "web" / "media", SITE / "media")
     for v in ("mala", "corregida"):
-        shutil.copy(ej / v / "banner.png", SITE / "media" / f"banner-{v}.png")
         (SITE / "informes" / v).mkdir(parents=True)
         for l in ("es", "en"):
             shutil.copy(ej / v / f"informe_{l}.pdf", SITE / "informes" / v / f"informe_{l}.pdf")

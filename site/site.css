@@ -5,7 +5,7 @@
 
 /* Capa 1 · valores (paleta "galleta": masa, chocolate, sello lila, semáforo) */
 :root{
-  --masa-50:#fbf8f2;--masa-100:#f3ecdf;--masa-200:#e5dac6;--choco-950:#1b1310;--choco-800:#33241d;--choco-600:#5a463b;
+  --masa-50:#f6f7f9;--masa-100:#eceef2;--masa-200:#dde1e7;--choco-950:#1b1310;--choco-800:#33241d;--choco-600:#5a463b;
   --lila-700:#5c3a9e;--lila-300:#c9b2f2;--rojo-700:#a3261d;--rojo-100:#fbe3df;--verde-700:#1f6b3d;--verde-100:#dff2e5;--azul-700:#1f4fc4;--azul-300:#a8bfff;
 /* Capa 2 · semántica */
   --bg:var(--masa-50);--surface:#fff;--surface-2:var(--masa-100);--line:var(--masa-200);--text:var(--choco-950);--muted:var(--choco-600);
@@ -39,6 +39,7 @@ section{padding:40px 0;border-top:1px solid var(--line)}
 .hero h1{font-size:clamp(2rem,5vw,3.3rem);max-width:21ch}
 .hero p{color:var(--hero-muted);max-width:62ch;font-size:1.05rem}
 .chip{display:inline-block;font:400 .85rem "Fira Code",monospace;border:1px solid var(--hero-accent);color:var(--hero-accent);border-radius:99px;padding:2px 12px;margin-bottom:14px}
+.link-sec{color:var(--link);font-weight:700;text-underline-offset:3px}
 .cta{display:inline-block;background:var(--btn-bg);color:var(--btn-text);font-weight:700;text-decoration:none;padding:12px 18px;border-radius:8px}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:20px 0}
 .stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
